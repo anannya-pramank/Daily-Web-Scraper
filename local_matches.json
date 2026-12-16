@@ -1,95 +1,136 @@
 {
- "created_utc": "2026-11-30T23:49:32.155991+00:00",
- "tender_portal_down": true,
+ "created_utc": "2026-12-16T23:50:14.054479+00:00",
+ "tender_portal_down": false,
  "tender_gate_stats": {
-  "rows": 0,
-  "excluded": 0,
-  "no_gate": 0,
+  "rows": 339,
+  "excluded": 18,
+  "no_gate": 320,
   "passed_legal": 0,
   "passed_topic": 0,
-  "passed_energy": 0,
+  "passed_energy": 1,
   "passed_env": 0
  },
  "results": [
   {
-   "org": "ESG Today",
-   "category": "ESG News",
-   "keyword": "Climate Fund",
-   "title": "GEF Capital Raises $615 Million for New India-Focused Climate Fund",
-   "article_url": "https://www.esgtoday.com/gef-capital-raises-615-million-for-new-india-focused-climate-fund/?utm_source=rss&utm_medium=rss&utm_campaign=gef-capital-raises-615-million-for-new-india-focused-climate-fund",
-   "date": "30 Nov 2026",
-   "snippet": "Global sustainability-focused private equity investor GEF Capital Partners announced that it has raised $615 million […]",
-   "uid": "484adea15511e5"
+   "org": "CPPP Active Tenders – Central",
+   "category": "Tenders",
+   "keyword": "Wind Energy Project",
+   "title": "REQUEST FOR PROPOSAL (RFP) FOR LAND AGGREGATION FOR ISTS CONNECTED WIND ENERGY PROJECT WITH CAPACITY OF 249.1 MW IN THE VICINITY OF LAKADIA-II ISTS GR",
+   "article_url": "https://eprocure.gov.in/cppp/#/activeTenders?tenderId=TeCl-2026-TN000008",
+   "date": "Deadline: 18 Dec 2026",
+   "reference": "TeCL/CC/Wind/2026-27/11 · Tender ID TeCl-2026-TN000008",
+   "snippet": "01-10-2026 12:10 18-12-2026 15:00 18-12-2026 15:30 REQUEST FOR PROPOSAL (RFP) FOR LAND AGGREGATION FOR ISTS CONNECTED WIND ENERGY PROJECT WITH CAPACITY OF 249.1 MW IN THE VICINITY OF LAKADIA-II ISTS GRID SUBSTATION, GUJARAT REQUEST FOR PROPOSAL (RFP) FOR LAND AGGREGATION FOR ISTS CONNECTED WIND ENERGY PROJECT WITH CAPACITY OF 249.1 MW IN THE VICINITY OF LAKADIA-II ISTS GRID SUBSTATION, GUJARAT TeCL/CC/Wind/2026-27/11 TeCl-2026-TN000008 Terra Clean Limited Ministry of Petroleum and Natural Gas Land/Building",
+   "uid": "2cb8f0b16a281f"
   },
   {
    "org": "ESG Today",
    "category": "ESG News",
-   "keyword": "Climate Fund",
-   "title": "GEF Capital Raises $615 Million for New India-Focused Climate Fund",
-   "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPakFFSk5YZEgxS3pIWUJSTVRVajd2RGpETlNzUDNjSEpXdlc4Y2ZyR01oQkhVVDhNY2dKbFh2dFAtWFJRWmNRUlpvOEZjVjRtY2tTQm1zSDljY0o3WnhCZmJnQVI5aUYxS0JHbXpyTnFjODhQSGtHRTZPNDRLdEpEWDBYaWprMy11dmxPRUVoUTdIbElhU0E?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "GEF Capital Raises $615 Million for New India-Focused Climate Fund ESG Today",
-   "uid": "d9cee70f4ec408"
+   "keyword": "ISSB",
+   "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
+   "article_url": "https://www.esgtoday.com/gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements/?utm_source=rss&utm_medium=rss&utm_campaign=gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements",
+   "date": "15 Dec 2026",
+   "snippet": "The Global Reporting Initiative (GRI) has called on the IFRS Foundation’s International Sustainability Standards Board […]",
+   "uid": "abf08f06b96991"
   },
   {
    "org": "ESG Today",
    "category": "ESG News",
-   "keyword": "Green Bond",
-   "title": "Sustainable Investments from $85 Billion EU Green Bond Program “Materially Overstated”: Auditor",
-   "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkRoR2xLdWxweUVWUVctNEU5RmZEOEhOR0xjQ3J0bVduOTdUMWhEV2V4MWwzdkZIWVYwV2x6QW96YjlMaUkxOWsyYk56cDQyd2NaNmZ6VkthQXBqVlNqYXg5Z25uYzNtbFNOWjdBd1ZFd0tFRTJSb2QxMm9CbkRrV1M1WnlLUFN0TU9oYTA5WEN0SG1RdThMbC1UendPc21mbldGU3MtcUtFR253QTZSY00wcWl0azBC?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "Sustainable Investments from $85 Billion EU Green Bond Program “Materially Overstated”: Auditor ESG Today",
-   "uid": "4ec0bf9552bb2f"
+   "keyword": "ISSB",
+   "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
+   "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUtwQ21mcFE2LWs1cGVtcXRwYlhTalNrTXRDMlRIOVVOOU5KcFVBSkFJa1prTG9McXgtXzV1WDktb3E1OHoyZEE2cXFwZU1fOGZrZW00SEhiMVVqc0hmUHFQQ0hRLVJvalRWMVZLS2JpQUl5dDFBYnotRE55TG52ZnBEQURYTDVDSG1YYzQtMGk5XzU4WFdHV3hmTzdtbC1ZZmo1LTVqTFhXeUh4Wi1j?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements ESG Today",
+   "uid": "65ec1b15feaeef"
+  },
+  {
+   "org": "ESG Today",
+   "category": "ESG News",
+   "keyword": "ESG Investing",
+   "title": "Integrum ESG Acquires Sustainable Investing Research Provider Ethical Screening",
+   "article_url": "https://www.esgtoday.com/integrum-esg-acquires-sustainable-investing-research-provider-ethical-screening/?utm_source=rss&utm_medium=rss&utm_campaign=integrum-esg-acquires-sustainable-investing-research-provider-ethical-screening",
+   "date": "16 Dec 2026",
+   "snippet": "ESG investing data-focused software provider Integrum ESG announced today the acquisition of sustainability-focused investing research […]",
+   "uid": "9dc8865a5cae3d"
   },
   {
    "org": "GreenBiz / Trellis",
    "category": "ESG News",
-   "keyword": "Sustainability",
-   "title": "COP31 left the driver’s seat empty. Here’s how sustainability executives can steer",
-   "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2dGTURuc0Z2eWVpelhIZFpoQjVoRDVXRmtkdVZOdXA2U3E1WFI0Mm9LUjhrWlhrTmFhTU5PRDljaEhMOXFneFZDeElRNENlb1k2c3VNYVRob0ZQa1hURmsybklKTDMyT2FlMndUU0pLTXlka2tHRkN6TU03cjR6T1JRaEFaMC1XWll1M2t6X2dWZGs5RGxkU0R0ckx2QUVUSi00X1c2TlJTczNm?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "COP31 left the driver’s seat empty. Here’s how sustainability executives can steer Trellis Group",
-   "uid": "57e65007b79cdb"
+   "keyword": "Climate Risk",
+   "title": "How CSOs can translate climate risk into action",
+   "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVGlQNGpsXzVqMEhLaXA2bDZZaFlkQnZtcEE0cFFzYXpxU21rN0pSbDlwdk5nYnAxUm9VSjBtVlF1cVZ5N3F6NG40Tl9qZDZaZ0hKVTBvd0xvUjkwVk1lS0xMVWh2N1A4TExoTWdCU0s0SVNsLVhWX1BMeFlpR1pFMmJn?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "How CSOs can translate climate risk into action Trellis Group",
+   "uid": "262ed6cd8439e1"
   },
   {
    "org": "ESG News",
    "category": "ESG News",
-   "keyword": "ESG",
-   "title": "Octopus Energy, Canvas Homes Fit 117 Teesside Rentals With Own Heat Pumps and EV Chargers",
-   "article_url": "https://esgnews.com/octopus-energy-zero-bills-teesside-rentals/",
-   "date": "30 Nov 2026",
-   "snippet": "Octopus Energy, the UK’s largest energy supplier, has partnered with Canvas Homes on a 117-home rental development in Teesside. It is the first Zero Bills site to fit Octopus’ own […] The post Octopus Energy, Canvas Homes Fit 117 Teesside Rentals With Own Heat Pumps and EV Chargers appeared first on ESG News.",
-   "uid": "fcd89769e64d3a"
+   "keyword": "CBAM",
+   "title": "Dutch Regulator Pauses CBAM Enforcement on Electricity Imports",
+   "article_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5TG9Gd0E5Nm1vbENvXzVlUDJoRGlmODA2R3RuRV9OR2c1NHY1eVZfb1RwRXlLdHl1elJka1MxZDJ1cGE0SlBaNWpFWTZsSXB3SXNXM3lWcm5UcWVUYTB5Q2lxTWlZdlBwM092VmVWc3I?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "Dutch Regulator Pauses CBAM Enforcement on Electricity Imports ESG News",
+   "uid": "1b1684748bd9c2"
   },
   {
    "org": "ESG News",
    "category": "ESG News",
-   "keyword": "COP31",
-   "title": "Bangladesh Lands $62.9 Million in COP31 Grants for Coastal Resilience and Disaster Insurance",
-   "article_url": "https://esgnews.com/bangladesh-cop31-climate-grants-coastal-insurance/",
-   "date": "30 Nov 2026",
-   "snippet": "Bangladesh secured about $62.9 million in climate grant commitments at COP31, Environment Minister Abdul Awal Mintoo said on Monday. The total combines a $30 million coastal resilience grant with a […] The post Bangladesh Lands $62.9 Million in COP31 Grants for Coastal Resilience and Disaster Insurance appeared first on ESG News.",
-   "uid": "336eb188c774d2"
+   "keyword": "Double Materiality",
+   "title": "KPMG Survey: 83% of Large Companies Now Report on Sustainability",
+   "article_url": "https://esgnews.com/kpmg-sustainability-reporting-survey-2026/",
+   "date": "16 Dec 2026",
+   "snippet": "KPMG's 2026 survey of 5,500 companies finds sustainability reporting at a record 83%, with assurance, double materiality and Scope 3 disclosure all rising. The post KPMG Survey: 83% of Large Companies Now Report on Sustainability appeared first on ESG News.",
+   "uid": "9ce63eca8a5bac"
   },
   {
    "org": "ESG News",
    "category": "ESG News",
-   "keyword": "Solar",
-   "title": "CIP Secures $990 Million in Bank Debt for 864 MWdc La Alegría Solar and Storage Project in Mexico",
-   "article_url": "https://esgnews.com/cip-la-alegria-solar-financial-close-mexico/",
-   "date": "30 Nov 2026",
-   "snippet": "Copenhagen Infrastructure Partners (CIP) has reached financial close on La Alegría Solar in Campeche, Mexico, through its Growth Markets Fund II (GMF II). The project combines 864 MWdc (direct-current capacity) […] The post CIP Secures $990 Million in Bank Debt for 864 MWdc La Alegría Solar and Storage Project in Mexico appeared first on ESG News.",
-   "uid": "fc56c9c7f87c8e"
+   "keyword": "Biomass Power",
+   "title": "Rhinoflux Raises $18 Million for Flameless Biomass Power",
+   "article_url": "https://esgnews.com/rhinoflux-series-a-flameless-biomass-power/",
+   "date": "16 Dec 2026",
+   "snippet": "Kyoto University spin-out Rhinoflux raised $18 million in a Series A first close to build a pilot plant for flameless biomass power with built-in CO2 capture. The post Rhinoflux Raises $18 Million for Flameless Biomass Power appeared first on ESG News.",
+   "uid": "01a59b0de02cc0"
+  },
+  {
+   "org": "Sustainability Magazine",
+   "category": "ESG News",
+   "keyword": "Carbon Market",
+   "title": "Sheri Hickok on Boardroom Trust and Carbon Market Value",
+   "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGFIXzBzQnpzaGlYSndudFVKalJVLTdxSjdDcGxxQUJrTURMc1BtcHk4b2lMUWt6MHNYc1oxdTFKU2lHMWZDZHMwbC00akprVm9FT1FpSVlITXRjcHlTNFlSalh2akZPcGVpM1pFcmRCbS1oQnVuNWpnb2RyNkxmREZkZE42Mm5ELV9EZWw5MTB5Y0l4Ti1GS0FScGZIeW05d0RDWU1SX3JMSVZ4eEE?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "Sheri Hickok on Boardroom Trust and Carbon Market Value Sustainability Magazine",
+   "uid": "33a1293c7ff8b0"
+  },
+  {
+   "org": "Sustainability Magazine",
+   "category": "ESG News",
+   "keyword": "Carbon Credits",
+   "title": "Sheri Hickok: Why Carbon Credits now sit in the boardroom",
+   "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGJvZDY4eTR6M1J0YUVQQUo4djJaMEV4S0JpelBORUpZNE5Lc2lFX0c2NVZkWmVaRU94aDlkLXJUaHBDb1dkZHZqMFZPWHRHc1J0Y1Q5azZfRS05MGZaNXZ5U2tYbzBreWpoekhIaGVSNFdhZFlqOTZCSlh6SjlqUU5LT18wV0Y1c2F2RW5mNWowVHJGQ29relYtbw?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "Sheri Hickok: Why Carbon Credits now sit in the boardroom Sustainability Magazine",
+   "uid": "d22be09e763ac2"
   },
   {
    "org": "Sustainability Magazine",
    "category": "ESG News",
    "keyword": "Sustainability",
-   "title": "PepsiCo’s Progress in Deforestation-Free Ingredient Sourcing",
-   "article_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjhySGM1LW1tb1hRa0s5dG1yejFoQ0N6UmRrd3A4ZmhaVzVyWWprUUhXZkxsOHBkZmdsUkNwUVZnNEh0RXBNSzh1T21OMGlra3R3ZE4wOElQNkNGTXJRWGw3TU4tcU5qWmNkcEFoQW5CQl9zbG1fR2Y0QWlSOHdwdkJxX3laVmYyeGhuM3B0RGdUSW94OXRUcXRB?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "PepsiCo’s Progress in Deforestation-Free Ingredient Sourcing Sustainability Magazine",
-   "uid": "34c621ee651f9a"
+   "title": "Atlassian 2026 Report Weighs AI Growth, Net Zero & Inclusion",
+   "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWR2TFZjckNhMnNmanlpMFhyQ3VKdlNub2d5eFQ0eU9tSVRtalo3c0E4YXQ1cjlPdFdsSktpakFQYWRCM29DYVQzZkJucEkwMHl6Wjh6Q3Y4VWcwdzJXOThmUkUzRC1XS3hvaGgweFJEb005aWp3Sjdlam1hUXk0MDlSNlRCLXoxWmUzR1gxeDE4Nm83Vy1PQk9tRFBuLUxIX3pYc1A3alV4dkV5cHZFck5RUTNkNFhw?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "Atlassian 2026 Report Weighs AI Growth, Net Zero & Inclusion Sustainability Magazine",
+   "uid": "4956916be2531d"
+  },
+  {
+   "org": "ESG Dive",
+   "category": "ESG News",
+   "keyword": "Scope 3",
+   "title": "Scope 3 reporting hits 76% globally, but US progress lags: KPMG",
+   "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZmg0X2hfdEMtVm5iNnk4QkI2cGFxS0gzODRGZmFuR2ZiNWlOZDhsZVRWcU1ERHZXUER1Q3RzakVQbkptbHJmT0JXeElhTXZXa0QxamI5eUFxV24wTEVIOGRzamF6aElFdUNOWWFPUlJ1dlF4NU1XUWppVWpYcmx1RlF2bi1VWEhHUjdwWDNWUHNWUF91ZHRveVB6QVdYNUdSS2liTUV2cnE?oc=5",
+   "date": "16 Dec 2026",
+   "snippet": "Scope 3 reporting hits 76% globally, but US progress lags: KPMG ESG Dive",
+   "uid": "d200d9e84db408"
   },
   {
    "org": "GreenMoney",
@@ -110,16 +151,6 @@
    "date": "",
    "snippet": "Spotlight How agentic AI is transforming treasury beyond spreadsheets 02 Sept 2026 | Hemal Shah Turning climate risk into a growth engine for banks 17 Aug 2026 | EY India How banks can balance risks with results through hedge accounting 11 Aug 2026 | 8m 40s",
    "uid": "6a5a6de6455ff0"
-  },
-  {
-   "org": "EY",
-   "category": "ESG News",
-   "keyword": "EV",
-   "title": "How EV charging infrastructure in India can scale sustainably",
-   "article_url": "https://www.ey.com/en_in/insights/automotive/how-ev-charging-infrastructure-in-india-can-scale-sustainably",
-   "date": "",
-   "snippet": "How EV charging infrastructure in India can scale sustainably Discover how India can scale EV charging infrastructure through higher utilization, localization, interoperability and supportive EV charging policies. Kapil Bansal",
-   "uid": "6fca2f69874193"
   },
   {
    "org": "KPMG",
@@ -150,6 +181,16 @@
    "date": "",
    "snippet": "Safeguarding Sustainability A Dynamic Risk Assessment for the Sustainability Agenda Read more",
    "uid": "ccf15869102a90"
+  },
+  {
+   "org": "McKinsey",
+   "category": "ESG News",
+   "keyword": "Climate Action",
+   "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
+   "article_url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
+   "date": "Fri, 04 Dec 2026",
+   "snippet": "The official negotiations did not result in an agreement, but the United Nations Conference of the Parties in Antalya highlighted the business case for climate action—whether the threefold returns on adaptation spending or increasingly cost-competitive clean technologies.",
+   "uid": "31475efb72c0e8"
   },
   {
    "org": "BCG",
@@ -194,72 +235,82 @@
   {
    "org": "PIB India",
    "category": "ESG News",
-   "keyword": "Energy Transition",
-   "title": "India's Wind Energy Transition",
-   "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPWHFlejB0NGlNUDdpTFFHOGpWUjJNQUJyMThTdk0yNlEySXRKaHdSVVRZeDNIWVREVFlVSDBwUVlDV0V4eGJSOWxYOU5Tbl9UUnZMejl3NXU5UXRoQklYTmdoTGg?oc=5",
-   "date": "29 Nov 2026",
-   "snippet": "India's Wind Energy Transition pib.gov.in",
-   "uid": "cffc7720c6798d"
+   "keyword": "Climate Finance",
+   "title": "India calls for an Open, Transparent and Equitable Second Global Stocktake under Paris Agreement; Presses for Accountability on Climate Finance and Technology Transfer, at COP31 in Antalya (Türkiye)",
+   "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Mbmc5WWZVU2ZRXzZfaVlNdzJZRVNWQmRQR1lRUnNXUlM4NHA0SldKTjVEUWN4OEFybEw2eVgzcTl0c2tBeVRuZndfbzFaUDB1dVlaZlhLTjVlRndCY05qZFhFS0tvdkx1ZkRQVlNheEtPSllKMVRvVXVkNmNqdw?oc=5",
+   "date": "16 Dec 2026",
+   "snippet": "India calls for an Open, Transparent and Equitable Second Global Stocktake under Paris Agreement; Presses for Accountability on Climate Finance and Technology Transfer, at COP31 in Antalya (Türkiye) Press Information Bureau",
+   "uid": "5fa6b3de53062e"
   },
   {
-   "org": "Economic Times",
+   "org": "PIB India",
    "category": "ESG News",
-   "keyword": "Climate Fund",
-   "title": "India welcomes $50 million climate fund pledge at COP31",
-   "article_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQenFBVU9kRnRZbndiNXNNeFdtbVdMN09id0ZTVFZRLVNoV09IeVVHYUNHemxGaVBmdDlqYl83em9mNW5YWVNqWF9jOEYtTXBaUWVYamdBWGdMRGJ6YXNLSG0wSTFiX09rMDB2ODg1N2Vxa1oyLU5vbU1jWS1ELTdON1lkRy0yWmUyeEpCbi1jcXU3Vk9jdE9wOWxRYTZpcjBxOTdKNWt0cnpiOGJVMTB0c3MtalgwVk5MN3FnY2doWGQwbXVkOVFBTm1SYzgyRjVxblllaHo2MWdXZGfSAeABQVVfeXFMTVNRZklCYWE3dGFTWXUtZ3BPZ05HYnpIcGlITFd3SHkwa2pNbHkzX1hxVkhDLUhYaVhLOU94TGJLVlRCdHVBVk9sTWpaZXBQME5UY1BXZGxYUUtZdDRaRjdYTTU2dGhLV29hWVNUSkkwLTl6Z2I0XzBJUzJ0YURxdlRqQUlaYVN0cHcyM3k0TnhXYTVZTUZRRXZHclpEWHZGRHNRVTdJVUdXMTZKdjJvS0dyWnNPUUdXXzZzX2ZlRWhDcTlSdXlPRlRONXU1NTRudURfSzZDb05kNy1JWlVGMGE?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "India welcomes $50 million climate fund pledge at COP31 ET Sustainability",
-   "uid": "1681a617f4b60c"
+   "keyword": "Paris Agreement",
+   "title": "COP31 should focus on Closing Gaps, Fulfilling Commitments and Accelerating Implementation of Paris Agreement, stresses India",
+   "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XQXQ3d3FIV2R2UWlzdFVhaEtpUGR4M2cxX3F1NkZMZHc4OUFBbWhkQjJBRWU0Q0Q2VFJkQ0M0bXhsZDV6STEtNndIZnV3dzV0M3hFdnM0Z0FTWWhXUFExbEtYOVJ4RFkybE1DUllOVVVFWGpnT2UzcjNZNlA?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "COP31 should focus on Closing Gaps, Fulfilling Commitments and Accelerating Implementation of Paris Agreement, stresses India Press Information Bureau",
+   "uid": "e8ee5b37066f10"
   },
   {
-   "org": "Economic Times",
+   "org": "PIB India",
    "category": "ESG News",
    "keyword": "Climate Finance",
-   "title": "Climate finance must put jobs and inclusion first",
-   "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbEFRN0RjdjAzbWtkVWo5dF9ETU5HOVhZa2VDTkllbHd4VUZkQVVJeFpoQkdVZzlBZDFGWjI2VGxMck1RcVJSeFBPSjVqbE9ra2dONDlzR2NHNG1CVWpORmFZeFVzMVdWUEZ0ajNKcHlwb3RkTndlLWg5QnphRkNHb1NrVVhzcVhJZkFQSjJQQ0gxS0tLWmgtamJJRHpUdVY2dkVKcE51ckJDOFJ1aEY3QTdmczR0RXRKOVJoVWNpTVdBTUtoMWJoeQ?oc=5",
-   "date": "28 Nov 2026",
-   "snippet": "Climate finance must put jobs and inclusion first climate.economictimes.indiatimes.com",
-   "uid": "19e3c543ed5d00"
+   "title": "India calls for Equity, Climate Justice and Fulfilment of Climate Finance Obligations at UNFCCC COP31, at Antalya (Türkiye)",
+   "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkRkZlc1YlJNV3ZwVTJTX2N1RXN1a1NpMlZ6SDl6YXlQVzdrUE1JVVNxVnNfa2k3Zi1MbnpHZHZiUHNfRFRDNlRnTnVfLUZGOExYWEpNT1YzcS1aTEFvUmJhQ0xScVhqVEZjREVrdW8xcnNHR3NDYnRHdTZqbE1vWA?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "India calls for Equity, Climate Justice and Fulfilment of Climate Finance Obligations at UNFCCC COP31, at Antalya (Türkiye) Press Information Bureau",
+   "uid": "b9a0eea4d6ccd3"
   },
   {
    "org": "Economic Times",
    "category": "ESG News",
-   "keyword": "Renewable Energy",
-   "title": "Centre nudges states to expand grid capacity for renewable energy",
-   "article_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeXQzWHZ5SDNkb3Z4U202VHhyNTZBcEFySkc2ZzVScjJsYWJLdW1UWjAtR0NwWTUyRzF3Nk5aLXhfRzNvRDZEOTdUVGZFZTRTQW5mR3RMNUhUUmNUSkRJeHFsTndsTUZEaGJpdzlKMm9jRjNSaXFjcFMtVFRfcWxYdnhnb0xpTDVrM21sVHZLdHNLUl9HWGc2dHJYQ2hYZzdLX0l2b29fekRtR2VKRlFTYV9RdWpaTUFCTWxYVVhwUVF1NXdaSjB3dTgtOTY1d0NFZzI1UkhNcnZNNmRBNjRkZTYtSVpIdF9VX0HSAe8BQVVfeXFMTXZmTHNINWc5dE5SOHkyMkxXbTlfekFzbDRUZDBqRTlwMjlUZGZsYi1pR05VTE1hamcwVzAxZGdpNmIwWnFKcGpNNG0xeFM1Q1MtVG5fMlkxQlpla1BHOXRQbU84ekhVVWFWeGZWTm1rZTg3elh2Zzl2dmZUMi1Dc1Z5Nkg3VFB6UUJrY1o0Q2g0LXF0ZUcwMWpCSDQ1d1FVQ3NlOGVCTkFjN2xIbHBCbGFRbzU3RFgxRmREdXlCcVZlTHpBWmV2bjhVTU1jSGdoRGgxMnNocGFUN0dIUkF5V002bUctZzRNakZIUF9FTFE?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "Centre nudges states to expand grid capacity for renewable energy ET Sustainability",
-   "uid": "f8c3d524e180b8"
+   "keyword": "Sustainability",
+   "title": "India solar makers push for longer imported cell relief",
+   "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZi1BWkkzQ283SmUtc2l3SVk4TjdTY3VNYUJjNnZWdXVMQk9oMU5vbEJUMGJYOXZRMEQyM056MWxqZVhPSGQ2RXZHOFE0RlJoNzNkN1ZQYTBkZEpFcnF1UXkyMkNPZnR1Y0RNajJjaGo1OHJSdG52Ql9aaDhYWE9CdW4zcEw0ZjJJMTQwRHU0RVJFaEloQWVpVnhSZjVHQTYzX3lRWkhmYVVBRTY5emNiNXpEYmxwZmxxX2xrRzJZbUJSc0l4ZG1KR2l2VWxHeHRL0gHWAUFVX3lxTFBSdlFOTTNYN0FablVTNGRzYUlRaUwyR2ptaEJlWVFvNE9TdUZzUEg0cS1GZThqUVYyYXZRMktxTDNPc0hrdTFxVTNFdUoxVzdJdkdGeUl2ajBEUHFxLXg5a2RZcWJSOVJ0SVNtZXhiVnBFS1VkdGwxVXRqRlJEbi1mTmdmamg1UmpQNXRTM3JlSzdVQ0ZBNms3Z3NxQkpCRmlYLTBCdldEc3NRcHE5YmN3dGdOaHFpM0Eyb1k5UFlyclJwRVVIWmpvNlVrNFNwS1N5THR4SHc?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "India solar makers push for longer imported cell relief ET Sustainability",
+   "uid": "6cd29d92602dfa"
   },
   {
-   "org": "Bloomberg",
+   "org": "Economic Times",
    "category": "ESG News",
-   "keyword": "Carbon Market",
-   "title": "Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform",
-   "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGk3aXJoRHI2TGlETl9UcGlTcExFT1JLcl9Fc1R4VTI1WldwTE9fTjBFX1hLZW44V2Q0alFZWUY2b2pJajF4QnY3SllibnNpS09ETjZPZGFkTmtJTWNoY1RGdUlDckFjREJxbV9CeVl3OHVzWURld0ZHclYyUG1GamhFNzVhalRieXVwQWt2MXY4dTBUQjc2N0FnLXNyYWRDNEFfNG5fWmpaTThacG1Rc3hrSzk?oc=5",
-   "date": "29 Nov 2026",
-   "snippet": "Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform Bloomberg.com",
-   "uid": "e80cfcaabddbeb"
+   "keyword": "Battery Storage",
+   "title": "NLC India Renewables inks 12-year battery storage pact with SJVN",
+   "article_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZy1SNzlyZ2c0dWxkZGtyWWJHdUx4V2Y5cTl1QktZdU1Va0g5WTZVY0pqakNib2Q4eUk1TDJwa3YxX3ZaOFhXTUctQ1cteU5sX3h6bDBDLWNHbkVHRFVkWDlkRlF4S3IxRHpUTUJEV2xJMGxOcGZBdm8td1IxRF9ITEJjU25VZE9YMEhleW1LTmVTeGptcnN6eWtLSXBkUTZ5b3NLQ2lQLUhUdUZtMV9VUnBsTDRQaEp0eWY5c0NRS3FvTnk1QUFyX3NNQjdfemlGX0l4WGx0ZDZfRFRB0gHiAUFVX3lxTE5nRVNXNXlyQjNGSWZpSzgxcmhmWldSSXB2a0twenVrVDkxOHR0V1ppZ3FvMC0wTnprVlZadU5Ib3poRFFkSmdtb1prRUZQanJ5U1Q4M3JHZ1FvOE1YTE04RlNWdVUyUGtNUzdmZDBXV184bnpnRnUteUhnU0V2aXNwU2Y1aUVrSWJQSnliUG9aR09jNl9JeXo4dUcyRUhBdXpmajRranpjbEVMRzVCRnNFQjZFM292cDVhNGRwV243eEV3TmhrOERnQ0NkNTlWOTdWQ1JXTjNnS2lwdHBHSl94a0E?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "NLC India Renewables inks 12-year battery storage pact with SJVN ET Sustainability",
+   "uid": "000a9ea06c84ee"
+  },
+  {
+   "org": "Economic Times",
+   "category": "ESG News",
+   "keyword": "Battery Storage",
+   "title": "Pace Digitek wins ₹1,073.74 crore Coal India battery storage order",
+   "article_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQekdSTHF6RHpHTVVISTlJRHh3d2NaOGVBVGFhc25mckJidDhjRjBIamtXTWV5ZDBEbUJ2SEVYWDhxRllZZlVNTkRmZWZJZ1VRR1NJRXd1QjVfMG9wODZNZUdOeFd3cE9QNGdKY0J5TDN1VDgyRXY0N2ZGNnQwNzIzU0hkb0tDUVZ0a2kxcDBaeFBpNlVfc3hCZU0zSFJSTk1sMFlSekdvOXdBcF84d2JIRi0tbUNXNkkwQzZiQmtFVURnWE5IMWxEU1RZbUowNk16bXp3WHlOakljaFk30gHiAUFVX3lxTE1WZUVCZi1tWEM5UlZzTDY4RkctQjJoYVF6dkdDNldmY3hFb3FrYnJrb2RWbXNxSjk0RFgydDU1c0g1dGttUThra2wwS2lQQ25VSndiaFBZRm9VbXEzQU5NT2lBQUtpRjVpaWtiTW9YWnBBTUVHUWFpSjdGaVM1MGpKWTVwNTRMaURMRXFrU0V3dHNyMWRmREZuWFJwN0RfUjU5dENDYnNpeU5GcUd5MXN2TEVQRHd5TXhVYldfYk1uU2lVYmpPbHRwV0ZaQXo2LXhjbnpsX0huVUtsbGNFVFl2clE?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "Pace Digitek wins ₹1,073.74 crore Coal India battery storage order ET Sustainability",
+   "uid": "71c81594fd1b4a"
+  },
+  {
+   "org": "Reuters",
+   "category": "ESG News",
+   "keyword": "Solar",
+   "title": "India solar module makers seek extension for imported cells, warn of severe shortage",
+   "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSXkzLUhuTTQxWGh6cEtkRkx6dHcxdzQ4NVF5NkRVN0VGZnc0ZFhrMlVLbmpINVdhc25OR2c2eWs2eUxTM0FFWjJWXzZEM0hVMTNjT3VuZVNDa041OXhVRWpOOUlvTl9zRGgyMzNIamxvaFNKSEZldUFhbjM1TmFadDZHRW03ZkhqVjlMWFhsMUU2SmRxSHlNNDNnY0FiOVR5MnVFYXoycUxQMG16VFhSUUIyWWR4c1FZeElBRUJrbFBaSi1rVktz?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "India solar module makers seek extension for imported cells, warn of severe shortage Reuters",
+   "uid": "662c79ccbf038c"
   },
   {
    "org": "UN Global Compact",
    "category": "ESG News",
    "keyword": "Clean Energy Transition",
-   "title": "UN Global Compact Brings Business and Government Together at COP31 to Accelerate Clean Energy Transition",
-   "article_url": "https://unglobalcompact.org/news/un-global-compact-brings-business-and-government-together-cop31-accelerate-clean-energy",
+   "title": "Companies Are Embedding Sustainability in Their Operations, but Extending Progress Across Value Chains Remains a Priority, UN Global Compact Report Finds",
+   "article_url": "https://unglobalcompact.org/news/companies-are-embedding-sustainability-their-operations-extending-progress-across-value-chains",
    "date": "",
-   "snippet": "The latest information from the UN Global Compact Read More Time range Time range Min Max Last month Last 3 months Last 6 months Last 12 months Browse by topic Anti-Corruption Climate & Environment Food Gender General Governance Human Rights Key Moments Labour & Decent Work Leadership Ocean SDG Integration SMEs & Sustainable Supply Chains Sustainable Finance Water Browse by region Africa Global Asia Europe Latin America & the Carribean Middle East and North Africa North America Oceania Apply November 2026 UN Global Compact Brings Business and Government Together at COP31 to Accelerate Clean Energy Transition The UN Global Compact today concluded two weeks of engagements at COP31 in Antalya, …",
-   "uid": "ac379d0eefea37"
-  },
-  {
-   "org": "ICGN",
-   "category": "ESG News",
-   "keyword": "ESG Conference",
-   "title": "ICGN Welcomes Korea’s Final Sustainability – Related Disclosure Roadmap",
-   "article_url": "https://icgn.org/icgn-welcomes-koreas-final-sustainability-related-disclosure-roadmap/",
-   "date": "",
-   "snippet": "News Awards Events and webinars ICGN updates Policy updates All News ICGN Welcomes Korea’s Final Sustainability – Related Disclosure Roadmap 28 July 2026 The International Corporate Governance Network (ICGN) sent a letter of appreciation to the Financial Services Commission (FSC), congratulating it on the final Sustainability-related Disclosure Roadmap announced on 8 July 2026. ICGN Appoints Peter van Veen as Global Policy Director 22 June 2026 The International Corporate Governance Network (ICGN) is pleased to announce the appointment of Peter van Veen as Global Policy Director, effective 1 August 2026. Global investor body considers worker engagement contributes to long-term success 10 Dec…",
-   "uid": "df96a3656f995f"
+   "snippet": "The latest information from the UN Global Compact Read More Time range Time range Min Max Last month Last 3 months Last 6 months Last 12 months Browse by topic Anti-Corruption Climate & Environment Food Gender General Governance Human Rights Key Moments Labour & Decent Work Leadership Ocean SDG Integration SMEs & Sustainable Supply Chains Sustainable Finance Water Browse by region Africa Global Asia Europe Latin America & the Carribean Middle East and North Africa North America Oceania Apply December 2026 Companies Are Embedding Sustainability in Their Operations, but Extending Progress Across Value Chains Remains a Priority, UN Global Compact Report Finds Analysis of disclosures from more t…",
+   "uid": "9743d21232d8e3"
   },
   {
    "org": "ICGN",
@@ -275,31 +326,51 @@
    "org": "World Economic Forum",
    "category": "ESG News",
    "keyword": "World Economic Forum",
-   "title": "- World Economic Forum",
-   "article_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "World Economic Forum",
-   "uid": "ebd04124b7e3a8"
+   "title": "When will India have more people than China? | World Economic Forum",
+   "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3FRaVlWMGFPaDFzRHV4TFJpVDdFd0RBRVFzZS1EeFNyQ1Z4WFNoTzlXQnpoeDg2SGdiUkVzbUV0TG9ZOTBtZndmNHFoWDhBSHBtLVVMTUIxMkwyamFrdTUyYzdhS2piRTdFS194YzBFNXhtWW1nYzRobG5sYktxbDJZcnRQMm9XQ2RzR1JXM1VOUEhZSUZCYVV5dw?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "When will India have more people than China? | World Economic Forum World Economic Forum",
+   "uid": "3f66714b504304"
   },
   {
    "org": "World Economic Forum",
    "category": "ESG News",
    "keyword": "World Economic Forum",
-   "title": "Shujiro Urata - World Economic Forum",
-   "article_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PSTdIRlY0R1AzS2hNVVJFUjBNMVlWMHFEZXdQXy1GMXZ6YU9sZjFBTTk0THVWLXd5U0RVQUhYS09uU2lkV2llSWNidTd0cDJjN05fX3o5WQ?oc=5",
-   "date": "29 Nov 2026",
-   "snippet": "Shujiro Urata World Economic Forum",
-   "uid": "07ad7fa446d64a"
+   "title": "Why grid infrastructure is the key to renewable energy in emerging markets",
+   "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2hGUkRWV29oeVBGYXp6M1BaRUI1ZXVvTFotZTdLNzNJMWtQaWUyVEtzVmU0UkZqZU9xajl3UkFXVDFVTldBb09rTkdVdlcwWU1HTkI1TS0wVGZVWlpxMkhua1o0Z2ZPSldvSGZGMnRxcGsxdUN0T0ZJNXJvcTlvYXR2TlYxYktmcHRCcWpfRVFCTHl1YVV5MUVNRnhWSThsV2loTzM3dExiOHM?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "Why grid infrastructure is the key to renewable energy in emerging markets World Economic Forum",
+   "uid": "2d0332e4b8ff78"
   },
   {
    "org": "World Economic Forum",
    "category": "ESG News",
    "keyword": "World Economic Forum",
-   "title": "Michelle Warren - World Economic Forum",
-   "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mVzF2UldUMnBtX284M2tuakJlTTRqOTNZbER1OHVWSmdncGpUSVFYa2Z5Y3pqdjg5d3hXYWp1ajlrQnYzbWZVZ1ZNaEpnUlMzUUxrTTJ4MHB4QQ?oc=5",
-   "date": "28 Nov 2026",
-   "snippet": "Michelle Warren World Economic Forum",
-   "uid": "975a0927ff0a24"
+   "title": "Carbon Intelligence: The Next Revolution in Climate Action",
+   "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHo2VHBSa0RMdlZLeGxDOWp4RU9kQWFuUnpVX0YtX2hKUUwxX2o5S25vWDlRcXVxTkgtc2ZfTWt4WjFwU0lnckpTUjVkWWw1U3BSTFltS09ldWliNnpuZFBYYXJfa29nU0lDMjdDQkxnRWNrODNBR0QtNFRjbmx2b1R2cEcwNl92UGV2YVNQR0ZfbE9XUVVuVTFZOHBrRTdLbTBLVQ?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "Carbon Intelligence: The Next Revolution in Climate Action World Economic Forum",
+   "uid": "60af2d211d97f4"
+  },
+  {
+   "org": "GRI",
+   "category": "ESG News",
+   "keyword": "ISSB",
+   "title": "To: International Sustainability Standards Board (ISSB) 7 Westferry Circus, Canary Wharf London E14 4HD United Kingdom Subject",
+   "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEVOUXJkeVpTTW5jVUFEZ2JVTzYtanhqd1hKcm5hX3pmNURVZjBIQTQ1MFl1VDUzczhGVnFJRGxxLUdZamIzaEFjV19Vek5sWVdDeENmNlYxUTU3QjkzRURmWVR3aVRfd0xWZFVlelFYcDVlMUhud19NVjRvYzhVanNtZ3huVzY1OWkxRE4tSmNDQUhZTkpwZGQzYXVDRTYzdFFQbg?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "To: International Sustainability Standards Board (ISSB) 7 Westferry Circus, Canary Wharf London E14 4HD United Kingdom Subject GRI",
+   "uid": "5bdbbf347336e1"
+  },
+  {
+   "org": "GRI",
+   "category": "ESG News",
+   "keyword": "GRI",
+   "title": "GRI calls for further integration of nature reporting standards",
+   "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnJfczBqS2lVYVpWWVZ3QVhaVEVMX3BYV0ZBZ1Z4TjJxUl9DQzZBbWN6NFU2RmdScHc4RnhKZUdGRWRVUjVWLVBGN2p0NEJoZUxKWFpDc1ZHTWNsTm9aVHducUpMM0tZbGFYUTUteHltLUd1aTZ3LW5OZzYwSVM3YjBDWEhtVHNvZGxUelB2WXRoNktHdWo0cm5GN25jS081QVNOZ1NBUWUwUEh2dEtBbGFyUQ?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "GRI calls for further integration of nature reporting standards GRI",
+   "uid": "a4fa6e79f51292"
   },
   {
    "org": "ISSB / SASB (IFRS Foundation)",
@@ -342,34 +413,34 @@
    "uid": "72288b5eac65a1"
   },
   {
-   "org": "Energy Intelligence",
+   "org": "Press Information Bureau",
    "category": "ESG News",
-   "keyword": "Climate Finance",
-   "title": "COP31’s Climate Finance Cop-Out",
-   "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EZndhajU1X2pZTUVXb0Z3VjZCM25GR0NvTjZDUGFGc3Z3VHB5NzVKellwNUJHZEZ3RnRRN1JDTUd2NkUwTlNLZHRGNUFhc2FsN2tpNzdnQm9jM0dVcmNTQ1gwX3dpcG1PMTVnV2loYWZ6UQ?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "COP31’s Climate Finance Cop-Out Energy Intelligence",
-   "uid": "8e6b0e5d46c02d"
+   "keyword": "Paris Agreement",
+   "title": "COP31 should focus on Closing Gaps, Fulfilling Commitments and Accelerating Implementation of Paris Agreement, stresses India",
+   "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XQXQ3d3FIV2R2UWlzdFVhaEtpUGR4M2cxX3F1NkZMZHc4OUFBbWhkQjJBRWU0Q0Q2VFJkQ0M0bXhsZDV6STEtNndIZnV3dzV0M3hFdnM0Z0FTWWhXUFExbEtYOVJ4RFkybE1DUllOVVVFWGpnT2UzcjNZNlA?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "COP31 should focus on Closing Gaps, Fulfilling Commitments and Accelerating Implementation of Paris Agreement, stresses India Press Information Bureau",
+   "uid": "e8ee5b37066f10"
   },
   {
    "org": "DD News",
    "category": "ESG News",
    "keyword": "COP31",
-   "title": "PM Modi highlights climate justice, shares Bhupender Yadav’s article on India’s role at COP31",
-   "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbzE4WWpRN0xReDZRbURBRGtzenJxMVg3Smd2el9LUFotNVFqYkptcmdOal9rSnllemFTV0xNNmdvdDFBeG53T3VoV0djUVFzRUV4UnBpVXBNaVlXaFFFc282d28zbk5rU2hYS1YzLUZPbGhBMTFyQ3JIMi1yNWowUkRFSGdjeHpCenZNQlA5Y1RTYjdOTllLRFlZTHVCel9YQi1TNDVVUzNyT3J3X2VuUE1YRE1FMFk?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "PM Modi highlights climate justice, shares Bhupender Yadav’s article on India’s role at COP31 DD News",
-   "uid": "56526b728da0f4"
+   "title": "India reaffirms commitment to climate multilateralism, seeks equitable outcome at UNFCCC COP31",
+   "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaHh1UC1UaVZ2aDZYTnlLc3BEbmhlR2pVNDFiYzRlM0tGZ2RmQS1iT2tYSE9WQWpST1BzdDZFUjhLN1ZJbW5pT29PX29QaEN2N0xUbE5RQy1IWC1VWnlVc3k3dWx3QjlvTmRHLW1PUG9wNmJRb2QzMXRhYUM5bDF6ak9YMU5RQTBOUWFvY1F5bkdOVmlDdjlpVlRBX3ZtS0JpWkVGUGdRYnY5cWNBLTFsQXhNbkxidmV4SDlr?oc=5",
+   "date": "15 Dec 2026",
+   "snippet": "India reaffirms commitment to climate multilateralism, seeks equitable outcome at UNFCCC COP31 DD News",
+   "uid": "e272ee63b341f8"
   },
   {
-   "org": "Vietnam.vn",
+   "org": "DD News",
    "category": "ESG News",
-   "keyword": "Net Emissions",
-   "title": "Negative net emissions, a new target after COP31",
-   "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jY1NWTWtsNVo2OWV2UXNVYl9pekNVbHZacjQtNWgyUzRuR0RkWlA4MGE0S0lGSnBiNjBYSmxXcGRSUDNmaEw3OHFSaXpTQVFSUnFVdm15WU9ZUTVCYUdzdWkzSlM3SWxVSFpvT2hobTB1VlB6?oc=5",
-   "date": "30 Nov 2026",
-   "snippet": "Negative net emissions, a new target after COP31 Vietnam.vn",
-   "uid": "6ddea2d6f63ed8"
+   "keyword": "COP31",
+   "title": "COP31 ends without climate pact, Bhupender Yadav says India engaged till the end",
+   "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkhCeDFhaTFpT08tbldMenJlaTFvTmdrcl9zOUluRkFhWGZaQ3UxMXZmRWp6V1VlNXk1blY1bm1MOWU2a2ZfRU0wV25sQmItVlJHSG83cXBMMTBKWDJLd2ZLOW1YVHliT0VtWlNORjBSQjhjeF85RjNtcWJ5RkNQYzdieEs2ZU5YU2hxTi1GWGFpWjd5SlJ3SnVPaHhpTUs4S1FlN2NRdnE?oc=5",
+   "date": "14 Dec 2026",
+   "snippet": "COP31 ends without climate pact, Bhupender Yadav says India engaged till the end DD News",
+   "uid": "7e2235c6014efc"
   }
  ]
 }
