@@ -1,146 +1,65 @@
 {
- "created_utc": "2026-12-17T23:51:03.491831+00:00",
+ "created_utc": "2026-12-26T00:05:07.597656+00:00",
  "tender_portal_down": false,
  "tender_gate_stats": {
-  "rows": 330,
-  "excluded": 17,
-  "no_gate": 312,
+  "rows": 11,
+  "excluded": 0,
+  "no_gate": 11,
   "passed_legal": 0,
   "passed_topic": 0,
-  "passed_energy": 1,
+  "passed_energy": 0,
   "passed_env": 0
  },
  "results": [
   {
-   "org": "CPPP Active Tenders – Central",
-   "category": "Tenders",
-   "keyword": "Wind Energy Project",
-   "title": "REQUEST FOR PROPOSAL (RFP) FOR LAND AGGREGATION FOR ISTS CONNECTED WIND ENERGY PROJECT WITH CAPACITY OF 249.1 MW IN THE VICINITY OF LAKADIA-II ISTS GR",
-   "article_url": "https://eprocure.gov.in/cppp/#/activeTenders?tenderId=TeCl-2026-TN000008",
-   "date": "Deadline: 28 Dec 2026",
-   "reference": "TeCL/CC/Wind/2026-27/11 · Tender ID TeCl-2026-TN000008",
-   "snippet": "01-10-2026 12:10 28-12-2026 15:00 28-12-2026 15:30 REQUEST FOR PROPOSAL (RFP) FOR LAND AGGREGATION FOR ISTS CONNECTED WIND ENERGY PROJECT WITH CAPACITY OF 249.1 MW IN THE VICINITY OF LAKADIA-II ISTS GRID SUBSTATION, GUJARAT REQUEST FOR PROPOSAL (RFP) FOR LAND AGGREGATION FOR ISTS CONNECTED WIND ENERGY PROJECT WITH CAPACITY OF 249.1 MW IN THE VICINITY OF LAKADIA-II ISTS GRID SUBSTATION, GUJARAT TeCL/CC/Wind/2026-27/11 TeCl-2026-TN000008 Terra Clean Limited Ministry of Petroleum and Natural Gas Land/Building",
-   "uid": "2cb8f0b16a281f"
+   "org": "ESG Today",
+   "category": "ESG News",
+   "keyword": "Climate Finance",
+   "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
+   "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2lKTTVmaEM5NzBYQTU0LUo3bHNycGhKa0JIRzB5RXJEMHRORWtlWGFrYlhfWm9ScU0xZUg0a2FyMlBtQkU3MDJjT2F4eHBxQzEtLXRHbjQyYlZMQnNYOVdyNXczVkE5UEFjSEFlRDYtVV9XVzJqWFp6UGNvMkFRdUo3b1prN3dNREdiV0c2MHpfWUc5Smsw?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "India Releases “Adaptation First” Climate Finance Taxonomy Framework ESG Today",
+   "uid": "15cab08311de86"
   },
   {
    "org": "ESG Today",
    "category": "ESG News",
-   "keyword": "ISSB",
-   "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
-   "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUtwQ21mcFE2LWs1cGVtcXRwYlhTalNrTXRDMlRIOVVOOU5KcFVBSkFJa1prTG9McXgtXzV1WDktb3E1OHoyZEE2cXFwZU1fOGZrZW00SEhiMVVqc0hmUHFQQ0hRLVJvalRWMVZLS2JpQUl5dDFBYnotRE55TG52ZnBEQURYTDVDSG1YYzQtMGk5XzU4WFdHV3hmTzdtbC1ZZmo1LTVqTFhXeUh4Wi1j?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements ESG Today",
-   "uid": "65ec1b15feaeef"
-  },
-  {
-   "org": "ESG Today",
-   "category": "ESG News",
-   "keyword": "ESG",
-   "title": "India Proposes Easing Regulatory Burden for ESG Ratings Providers",
-   "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUpMZ2V5a0JlSmhiRjVMVzlxdnJvd3lpejBGcTg0azAyeU5lSHVBRXBuZzRSREs1TzdRVVlSLUdVX0VSRkYxeGI0OGRSZnd4TWZDMjlrZ2syZFFGVFJ2TWpFWm1IeDV6c2o1Yk8zQlVmSERlMDNpX2NOaHRicTduUEZPdjhsc2kzX3AtYkdjRGZQRDc4WEE?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "India Proposes Easing Regulatory Burden for ESG Ratings Providers ESG Today",
-   "uid": "57d4878bf0a0f7"
-  },
-  {
-   "org": "ESG Today",
-   "category": "ESG News",
-   "keyword": "Carbon Emissions",
-   "title": "How Tariffs Inflate the Carbon Emissions that Companies Report",
-   "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEN4RTREb1g3QS1Cd2pLOEFJdWhLREw4bThPUjVKNDkyZkR0Si12bU9PWHQwY1dFSW5VTXg1UlNWdktaQ2tDZS1KcUFxNHZOekxrSURVbE91VzhYbEJXSVNWY0NfdHIzcV9hUllaaDQ0S09BUjd3aVhJT0ZVY0N0ZU4zS3FweFlabHhkS3hMbzctdw?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "How Tariffs Inflate the Carbon Emissions that Companies Report ESG Today",
-   "uid": "95b5f5af21ea3f"
-  },
-  {
-   "org": "GreenBiz / Trellis",
-   "category": "ESG News",
-   "keyword": "Water Footprint",
-   "title": "A new way to measure AI’s water footprint",
-   "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RQkt4RWRLZWNfNXVvbVRKSFNNa3NyellBWm82NWJtaU5RVEpFQzloT2NVNkx4NW41R3hHZmhKQkNTcXRPQy1YbWZkSUF6OFEyTmRlb0JpMVRySjRWeEtPVDBmYW5QRXFHMmEzbUln?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "A new way to measure AI’s water footprint Trellis Group",
-   "uid": "83facd3f4031ee"
+   "keyword": "Climate Finance",
+   "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
+   "article_url": "https://www.esgtoday.com/india-releases-adaptation-first-climate-finance-taxonomy-framework/?utm_source=rss&utm_medium=rss&utm_campaign=india-releases-adaptation-first-climate-finance-taxonomy-framework",
+   "date": "23 Dec 2026",
+   "snippet": "India’s Ministry of Finance announced the release of its finalized framework for its upcoming Climate […]",
+   "uid": "6f11e4f0f5cdfa"
   },
   {
    "org": "ESG News",
    "category": "ESG News",
-   "keyword": "ISSB",
-   "title": "GRI Asks ISSB to Cite GRI Disclosures in Nature Guidance",
-   "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91c0M4YjZfSkdGd09wUTMwaU14dXVzRHp4TlRCcUJCZEZsalNuREdHLVI0dk96ckw1QkxNYm56eVkyWk90RWx3Um81THdIMFU0NnhDU3lUMUtKMmlTT3VWWlBHUlJ1dw?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "GRI Asks ISSB to Cite GRI Disclosures in Nature Guidance ESG News",
-   "uid": "d669cced92d9ef"
+   "keyword": "Solar",
+   "title": "Metafin Raises $16 Million for Rural Solar in India",
+   "article_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByVUtPcWUyekRDZ0M2X0o5UUxZeHhPby16RWJpSjNiaHZWYWtneURxTUJUckd2eTdFLVFrdzRGcDd6NG5CVEtPcVBoMW1semp2SVlpQkdyVHRFUWdpZTNBMDJFOGpFWDZINHNIdg?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "Metafin Raises $16 Million for Rural Solar in India ESG News",
+   "uid": "d2a15bfdf4f4a4"
   },
   {
    "org": "ESG News",
    "category": "ESG News",
-   "keyword": "CBAM",
-   "title": "Dutch Regulator Pauses CBAM Enforcement on Electricity Imports",
-   "article_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5TG9Gd0E5Nm1vbENvXzVlUDJoRGlmODA2R3RuRV9OR2c1NHY1eVZfb1RwRXlLdHl1elJka1MxZDJ1cGE0SlBaNWpFWTZsSXB3SXNXM3lWcm5UcWVUYTB5Q2lxTWlZdlBwM092VmVWc3I?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "Dutch Regulator Pauses CBAM Enforcement on Electricity Imports ESG News",
-   "uid": "1b1684748bd9c2"
+   "keyword": "Article 6.2",
+   "title": "Carbon Desk Daily: WCI Cuts Auction Supply 14%, RWE Sued Again",
+   "article_url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+   "date": "23 Dec 2026",
+   "snippet": "California and Quebec trim February auction supply, Peruvians sue RWE again, and Peru and South Korea sign an Article 6.2 memorandum. The post Carbon Desk Daily: WCI Cuts Auction Supply 14%, RWE Sued Again appeared first on ESG News.",
+   "uid": "325d14410f06a2"
   },
   {
    "org": "ESG News",
    "category": "ESG News",
-   "keyword": "Double Materiality",
-   "title": "KPMG Survey: 83% of Large Companies Now Report on Sustainability",
-   "article_url": "https://esgnews.com/kpmg-sustainability-reporting-survey-2026/",
-   "date": "16 Dec 2026",
-   "snippet": "KPMG's 2026 survey of 5,500 companies finds sustainability reporting at a record 83%, with assurance, double materiality and Scope 3 disclosure all rising. The post KPMG Survey: 83% of Large Companies Now Report on Sustainability appeared first on ESG News.",
-   "uid": "9ce63eca8a5bac"
-  },
-  {
-   "org": "Sustainability Magazine",
-   "category": "ESG News",
-   "keyword": "Carbon Market",
-   "title": "Sheri Hickok on Boardroom Trust and Carbon Market Value",
-   "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGFIXzBzQnpzaGlYSndudFVKalJVLTdxSjdDcGxxQUJrTURMc1BtcHk4b2lMUWt6MHNYc1oxdTFKU2lHMWZDZHMwbC00akprVm9FT1FpSVlITXRjcHlTNFlSalh2akZPcGVpM1pFcmRCbS1oQnVuNWpnb2RyNkxmREZkZE42Mm5ELV9EZWw5MTB5Y0l4Ti1GS0FScGZIeW05d0RDWU1SX3JMSVZ4eEE?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "Sheri Hickok on Boardroom Trust and Carbon Market Value Sustainability Magazine",
-   "uid": "33a1293c7ff8b0"
-  },
-  {
-   "org": "Sustainability Magazine",
-   "category": "ESG News",
-   "keyword": "Sustainability",
-   "title": "Rodrigo Fernandes: How Can We Move Forward After COP31?",
-   "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSjVncGxaRExZU2xxMk1NODZLRnlqNWM3NTh4a3VfSmdhQ0pSazRhOVFyQjRPc2pOUDZoQjlkVGxqWEhjUFRiaGF3RC05YXM5a0pPRjBXMjI3aGV1cWhfVEF6a2FvS29tS1Z1R19vN2xDU05haGE2X193QzJCQmFISFVnZUQ0SS1zVWNPQi1tczRkMHI5dEtKdXRUSklzaWNRQmxNZ0VObHlEYWM?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "Rodrigo Fernandes: How Can We Move Forward After COP31? Sustainability Magazine",
-   "uid": "5eba8849f0d14b"
-  },
-  {
-   "org": "Sustainability Magazine",
-   "category": "ESG News",
-   "keyword": "Sustainable Finance",
-   "title": "Goldman Sachs' US$750bn Sustainable Finance Goal Sucess",
-   "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQk5nOWpFdG01djV3SnNkV2VJUEYyWF9FT2VnenFSckhtNC1kSWdlcTJJR1R4ZDU5QWpvTmxUQUg3LTBhWHEwejdYTnVidWtFc05IdU1OTEk2MGVMY2hfYzNLUWFRazFuQlFpNF9BZFphMGNjWGYwYkJDakJHQ3BBVGZJSFF1enZWVFd1Y0JJa3VxM2ppLVFzVjY3UlpqNWZKM2RTSXFmY3dEbTlueENHZ1h1NFZBNjJZ?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "Goldman Sachs' US$750bn Sustainable Finance Goal Sucess Sustainability Magazine",
-   "uid": "c27b4525f45953"
-  },
-  {
-   "org": "ESG Dive",
-   "category": "ESG News",
-   "keyword": "Scope 3",
-   "title": "Scope 3 reporting hits 76% globally, but US progress lags: KPMG",
-   "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZmg0X2hfdEMtVm5iNnk4QkI2cGFxS0gzODRGZmFuR2ZiNWlOZDhsZVRWcU1ERHZXUER1Q3RzakVQbkptbHJmT0JXeElhTXZXa0QxamI5eUFxV24wTEVIOGRzamF6aElFdUNOWWFPUlJ1dlF4NU1XUWppVWpYcmx1RlF2bi1VWEhHUjdwWDNWUHNWUF91ZHRveVB6QVdYNUdSS2liTUV2cnE?oc=5",
-   "date": "16 Dec 2026",
-   "snippet": "Scope 3 reporting hits 76% globally, but US progress lags: KPMG ESG Dive",
-   "uid": "d200d9e84db408"
-  },
-  {
-   "org": "ESG Dive",
-   "category": "ESG News",
-   "keyword": "Emissions",
-   "title": "Bain Capital inks SAF deal with Delta to curb business travel emissions",
-   "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZTZZSjl3bWZqWDhJX3FLOE5NOHZsbFRRQmx4VHlpX2NWaTNWZlB5a1llWS0wZXdXT21xa3BpRG1RM0FUN2ZnT3lyWHZoMXpLM3FQZWRXY2d0eTdKZUdSVlByLWJTV0l5dG1PZUtXU0N6ejF1elB5N2VmakkwNzAzMk14SnJLeUpROXhYdUtGTFRNTThadDJXektKaWhWOHlNcXBLVWFQWHAwYVRq?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "Bain Capital inks SAF deal with Delta to curb business travel emissions ESG Dive",
-   "uid": "11d9424a46d56b"
+   "keyword": "Solar",
+   "title": "India Builds 231 GW of Solar Module Capacity",
+   "article_url": "https://esgnews.com/india-solar-manufacturing-capacity-231-gw/",
+   "date": "23 Dec 2026",
+   "snippet": "India has 231 GW of solar module and 49 GW of cell capacity, but no PLI incentive funds had been paid out by November 30. The post India Builds 231 GW of Solar Module Capacity appeared first on ESG News.",
+   "uid": "fa32fe3607e392"
   },
   {
    "org": "GreenMoney",
@@ -151,16 +70,6 @@
    "date": "",
    "snippet": "Impact Investing Market at $1.76T, Indicating Resilience and Growth Despite a Challenging Economic Environment",
    "uid": "040b4de04e82e8"
-  },
-  {
-   "org": "PwC",
-   "category": "ESG News",
-   "keyword": "ISSB",
-   "title": "Sustainability now—A conversation with the ISSB Vice-Chair",
-   "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHhiVjZVcUxJdVpQb0IxOEhLVE9NSTdNVTFheWJCRXRGdG9uSE91RUhCX2w0aDgyMkFfYU43enVFLWxUQTBQOEVtSVRDbnVSdXh5ZW1uMUd4WnltVkJRY0NLZ0V2VGs2U2VHTDFGemFkWnhaZTk0SC1EbHp6ank2TElaVnZQc2ozbXc?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "Sustainability now—A conversation with the ISSB Vice-Chair PwC",
-   "uid": "1330d1fdd90a3d"
   },
   {
    "org": "EY",
@@ -203,14 +112,14 @@
    "uid": "ccf15869102a90"
   },
   {
-   "org": "McKinsey",
+   "org": "BCG",
    "category": "ESG News",
-   "keyword": "Climate Action",
-   "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
-   "article_url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
-   "date": "Fri, 04 Dec 2026",
-   "snippet": "The official negotiations did not result in an agreement, but the United Nations Conference of the Parties in Antalya highlighted the business case for climate action—whether the threefold returns on adaptation spending or increasingly cost-competitive clean technologies.",
-   "uid": "31475efb72c0e8"
+   "keyword": "Climate Finance",
+   "title": "Sustainable Finance and Investing",
+   "article_url": "https://www.bcg.com/capabilities/climate-change-sustainability/sustainable-finance-and-investing",
+   "date": "",
+   "snippet": "Video December 18, 2026 Where Investors Can Capture Value Five subsectors, about $423 billion in annual value by 2028, and measured results from cement plants to battery fleets. BCG and Temasek on where AI delivers returns and sustainability outcomes together. Play Video Sustainable Finance and Investing Article September 14, 2026 The Multiplier Effect of Impact Capital Every philanthropic dollar can pull in more capital—if funders know how. BCG research reveals what’s blocking impact-first investing, and where the multiplier effect works. Learn More Climate Change and Sustainability Article July 8, 2026 Redesigning Climate Resilience for a World of Financial Tipping Points The growing risk …",
+   "uid": "552cecbf28fc92"
   },
   {
    "org": "BCG",
@@ -221,6 +130,16 @@
    "date": "",
    "snippet": "Next Section Contact a Climate Change & Sustainability Expert Learn More Capability Social Impact Industry Energy Transition",
    "uid": "94730fce54ab8a"
+  },
+  {
+   "org": "BCG",
+   "category": "ESG News",
+   "keyword": "Voluntary Carbon Market",
+   "title": "Agribusiness Industry",
+   "article_url": "https://www.bcg.com/industries/industrial-goods/agribusiness-industry",
+   "date": "",
+   "snippet": "Video December 17, 2026 The Opportunity Is Broader than You Think Industrial process control, catastrophe risk pricing and grid congestion are moving to the center of climate investing. BCG and Temasek explain why, and what a $600 billion annual value pool by 2028 means for investors. Play Video Agribusiness Industry Article June 25, 2026 Agricultural Intelligence: How AI Is Reshaping the Global Food System AI has already begun to radically transform the entire agricultural value chain, democratizing the information advantage on which entire businesses have been built. Is your company ready? Learn More Video February 25, 2026 The Climate Win-Win We Shouldn’t Ignore BCG's Dave Sivaprasad and …",
+   "uid": "608d7ad58d7703"
   },
   {
    "org": "Bain",
@@ -257,110 +176,120 @@
    "category": "ESG News",
    "keyword": "Climate Finance",
    "title": "India calls for an Open, Transparent and Equitable Second Global Stocktake under Paris Agreement; Presses for Accountability on Climate Finance and Technology Transfer, at COP31 in Antalya (Türkiye)",
-   "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Mbmc5WWZVU2ZRXzZfaVlNdzJZRVNWQmRQR1lRUnNXUlM4NHA0SldKTjVEUWN4OEFybEw2eVgzcTl0c2tBeVRuZndfbzFaUDB1dVlaZlhLTjVlRndCY05qZFhFS0tvdkx1ZkRQVlNheEtPSllKMVRvVXVkNmNqdw?oc=5",
-   "date": "17 Dec 2026",
+   "article_url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxObnVpemwtLVpfQjM0MTBsc0diTzI5TmVrUzhPenhEVzBFWFhXTFdITTBLRGV1Z05YTzVmWGFyOHBsT2xxazV1b1VWZ191Y2dTTDhJZEJ2b0NZcjhtXy1Cenp1Y3dnTlVnS01BYnIxdEFkd3RaalRkWHZGRmNfVlRMYnItZHpFeVhMRHNRd1NCRmJwMnlhQlRsUUM4ajNabndzSVJWVHJXVV9EWl9kcXRNanBKc1dJalh5UXkySDVGZ1JSZ2hBcTZIQ3MwZHRKejJ0T0FneUo2VDM0RzFOcWVyUkdRbGZyVGtJb1RPamtxUlM2Rlhwak9Oejd3X0lISzhwWWY1VGhNQXpRaXJkdnNxQm9PeFlQM1NHWUY2a2JmbXRhNGxlNDZUYmxUbHVodFJ5SnEzX1FYU2VLSjlFRmQxaFZvMFR1cmxfUmMySGdabTBfcEgtWEppOXQ0emdmQUdGeE9tU0F6eWprd1dxV3ViaGJRbGR5X0RkUVZfcQ?oc=5",
+   "date": "25 Dec 2026",
    "snippet": "India calls for an Open, Transparent and Equitable Second Global Stocktake under Paris Agreement; Presses for Accountability on Climate Finance and Technology Transfer, at COP31 in Antalya (Türkiye) Press Information Bureau",
-   "uid": "5fa6b3de53062e"
-  },
-  {
-   "org": "PIB India",
-   "category": "ESG News",
-   "keyword": "Climate Finance",
-   "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
-   "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tZUJnb2RySVJaaWxKUGNPWWcxZi1JRmlXRVpFUmZMVDRnRVd5ZU5ZX19rTHZKNXdnSUk3UWZaR3ZzU041Zm5fdkpiTkdDU2NLbGpWRkFVUkFha1FZYXlDTTZDMmZzX1lzSnY4?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy Press Information Bureau",
-   "uid": "c5f8745352d32c"
+   "uid": "d12abc21499962"
   },
   {
    "org": "PIB India",
    "category": "ESG News",
    "keyword": "Climate Finance",
    "title": "INDIA’S CLIMATE FINANCE TAXONOMY FRAMEWORK",
-   "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGo1RnpWZmdTUWpFVzNQdGJJN0F6Umg3Y1M1UWR0YjRRTVFhUjVDVWhVS3hOQ1llNVBwQXdvcmoyS3JlRklxWWxCdkNvbllCMk9oVVZ5LU5kVndhRXNOOVZNQnFMV2pla25HQ290aG5Gc055ZkR5aXF4eF9TaXROUnV3Q1ltQjN3NVZaODdsMFB2UkJSNU1ZMkVxMEVNd0xBS1dMTUxn?oc=5",
-   "date": "17 Dec 2026",
+   "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaExGSWZwaG5fNEpycnVQb2VzMnJPZ3BYY0prQkZQbUZYU0hFa3B1QXlwZUVwLUZVb0J3MWFHbjN1OEttM24wU2IwSEdZal9Ud0F3OHJwNDJGeVN5MVZrWTJLVkZ2TjZDOUZtdjhnNjVuVk5pcDlRWWVuUzRscEZrSmJCQkRFZnppeG45SEVWOHBDZmJWNFI5OFBsVllUNFpNM2lFQl93?oc=5",
+   "date": "23 Dec 2026",
    "snippet": "INDIA’S CLIMATE FINANCE TAXONOMY FRAMEWORK Press Information Bureau",
-   "uid": "b36433ddcd257a"
+   "uid": "098b54f2939b20"
+  },
+  {
+   "org": "PIB India",
+   "category": "ESG News",
+   "keyword": "Extended Producer Responsibility",
+   "title": "PARLIAMENT QUESTION: Circular Economy Framework and Extended Producer Responsibility",
+   "article_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54UDJJT2lLcWFxVF95eGt1emtiZEIwa3RIY3gxUXhLUjdIVG9ReVpVelVvMDRWOVNXOC0xQnZQb0pUUFBtMF9pY241Mm9qMWNuYU8ycjluemFCUlY0djM4MXBxeUpiOFhHZlhmcFVaYWE?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "PARLIAMENT QUESTION: Circular Economy Framework and Extended Producer Responsibility Press Information Bureau",
+   "uid": "688a85f91f69de"
+  },
+  {
+   "org": "The Hindu",
+   "category": "ESG News",
+   "keyword": "Carbon Credits",
+   "title": "The equity question in the U.K.’s carbon taxation",
+   "article_url": "https://www.thehindu.com/opinion/op-ed/the-equity-question-in-the-uks-carbon-taxation/article71857143.ece",
+   "date": "26 Dec 2026",
+   "snippet": "India’s carbon credits deserve more than a discount",
+   "uid": "2476ffeaea6e57"
   },
   {
    "org": "Mint",
    "category": "ESG News",
-   "keyword": "Climate Finance",
-   "title": "India sets out climate finance taxonomy to bolster green investments",
-   "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOW1wMnJxRXlJMXFfQWIwSkhJbHlCNGNnOGtNZFN6YzBYUmIxNmJqSjdRQmhUblp5RHdESzFHLThVTE5ieHJsR1gyemNWcFluSk0yTlI1LXB3blZYekgtczg2TFFBU0l6MTN2VmhubjVJa1N4U3M1dUN0ajF5STdELS1YRkFEX2d4SXdMcDNKeWQteFVJbzF2Mld1aFIyZWxibnBmVW1uVGxLUDRfal8yb3BRTkZ4UdIBuwFBVV95cUxNaFJqRzBwMnRYRFI0ZHFfV2FreXk3ZlNjOTM5V05BRi0ySTRnMnRsUHA4VFQ1N1ZHaHl3WTVMYll3WFRza2lzUVlCQk5icFlmbkNuUjFtRVNnYjZFNEF3eTNxdHQ5bmVEdThmQ3EtVlV1dV9RSnpvS3ZjVmw2UU1KazN1UFZBLWZnV25DNENyUEI3SWlpVlZXQXBTcG1JT2NldE96cDk4TVJ2MUlKREJtZW8zNTVpSDUxaEhB?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "India sets out climate finance taxonomy to bolster green investments Livemint",
-   "uid": "ed5b402f60e6bb"
+   "keyword": "Carbon Credits",
+   "title": "India can't afford to have doubts raised about its carbon credits",
+   "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFpibWxYQ283bGNGdkloazhqaVl3WklxRmRkWWlQMFptWWptaVBGc01VLXBmbW5mTUFSenRldFNDdnhVNjQ3QTJfdDhINVRlYTJhNDBsYk1wYk9LRzRISHkxZE9SNTZaZkJaMDE5SVVyYy15NmdZcHZIMjU4OGtmWWRYSk9KcnF1cDNYWFV3R21mRWZxS0dpTDlLVU92NlVpMnVKUExUd3ZrQUFqRkgtd2RwMEp1cTNwejZwX1Y5cERyMUFPU0xjeVNB0gHPAUFVX3lxTE9yeVlobWt4ZzNuN3M4V1lVb2JDVGltc3VEZ2ZaSXBpckd5TFd1VkdMc1JDelFSN2hqR0c4THMxd3N1cDhqaThuajBqWkFJRnV1anZpQzFIWFJQRWcxSFdLbGlLVWNLeUlNSGF2dm5NWEY5dW4tZnVHQ2ZLSDdGYmM3QWhqYTJZR3NBZVdWSzZWRzNQUDFJMTZXT2NYZlA1QzAybTQ3UVIyVlFBeFlIcjRQNlZ6NEpqSlF1SGpENGNjd1pvT1RUeEpRa1g4UGhsQQ?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "India can't afford to have doubts raised about its carbon credits Livemint",
+   "uid": "f1886633ac5c74"
+  },
+  {
+   "org": "Mint",
+   "category": "ESG News",
+   "keyword": "Battery Storage",
+   "title": "Centre pushes battery storage to manage rooftop solar surge",
+   "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM2F3SVI5U3RRdGl3dlc0UTJEZ0tqOWdnOTNBWUd0U040RnBmdVJnVXQwUC1RdmRnSlQtRFJrRkpwMmc1TEZSOFlwWWVpYkc2VEIxQlB2MUZCbXQzSVhBbEIzQnJtNm80V3lLUVZoYXBFNVFQYUJCTkhreHNDRE8zUVhickZZM0dITV9EYkFBd1p2ZlkwcUpTUXN4WEpnRjBMSm9qbUoyY2M2ZGtUYTUxZjNPZFZBR2dmZWxuUtIBwgFBVV95cUxQM3cyZHM3b0w3S0p4dHlreDBqWndmYkNZcWZZSUp0RUZzWm1Ndy1sWGRacFZXZUQ5NVg5YUdvVjhKUTAxN0QybHpIRjVyUWIyYzAwYnZJOV9YcXF1aE42RFVSUEVyeHZUNzlGd1hvUGhCNkJ0NXczZWNpOHc3UlF6UmkwWXNwZEpzUFBSR2RHS0JfUHoyMWR5c1F6eGZyemc2ZEs3dm1ReTZMbi1aVWRfM25Gem9LeF9vM0ZMRjRPeElmUQ?oc=5",
+   "date": "24 Dec 2026",
+   "snippet": "Centre pushes battery storage to manage rooftop solar surge Livemint",
+   "uid": "f3f86a7e8d08ff"
   },
   {
    "org": "Economic Times",
    "category": "ESG News",
-   "keyword": "Carbon Emissions",
-   "title": "India Inc’s carbon emissions rise 7.1% even as emissions intensity falls 13.5% in FY26: CEEW-NSE study",
-   "article_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPakFtTGNwOGJlcHR5bWNpYVpleG5WYWxZbkFRbFpCT2RZTHNjdC1yekVDQ2ZGdmtPRjlhUHJZUV9BN2NtbkVKT2dxUF9GbjJqbGNNRmZxRnFxWFFaUmNNd3AzRm92bzRSNkUwRnI5cmVSWTVRb0taX1MwOEtIRnNvZ29uVEl3N0oyMHpDLVE3aHhJeTlRQjlCREl4elhXWXhYWUtwN2dQanR3VmxucFBpRHBtM19SaTB6X3NQano3dHk4Vllabm1MVmMwdGhzNHZFa2lKMUJBbmhicVNKRTdFSmgwb19TYl9IcG9YWXhicWlDMjA2RlVlVy1sbkkzcklUbS1OS1pCejRsU1c0Qnd0QkJPdHRNelNZRTRXS3pxQU85RU43cnhVTnhOZ1dZZ9IB-gFBVV95cUxQY2FMc3UwajdmNjNOVzJDUGh6VzJ2QnZRSUFWMUVZNENlT1N2b2dNRFhBZU9BQUhvT3RDMjVYQk8zbzZ0WVQzVjVtS3R4bFpSMUhvaElqZ3ZWNnI5NjJVY3RHaFhSN19IQktKQmNnRFBrMHRZVHhoOHVESG9QbEdPTzcxdnJHS05yS21hakMwdDdyaWxwVy1RLXVZRW1kZ2l0RmQtNzhvalVtRU5jT3FhYk04WWZNUHFGYndfLWJmUklPdWhFMmVfRWVXTl9JYWprWm1WQS05QjUzS25ISDhyVUlXSGV3UHdzSHJHdUQtUDJ1NDRHWExISXRn?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "India Inc’s carbon emissions rise 7.1% even as emissions intensity falls 13.5% in FY26: CEEW-NSE study ET EnergyWorld",
-   "uid": "78f2fe2349cd53"
+   "keyword": "Climate Finance",
+   "title": "India maps $22.7 trillion climate finance need for 2070 net zero",
+   "article_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemhHODJZd1FrWVNZamNyb19Fb0k5TnVXRjlqQnRQMjVHODZxYjNZVkNCbEk3b2NPWWd5OVBrRmtwbVJJenlRNThMWmhpWWw5TWJGVXpZazIzanJCVkZqRmt2cG9xbm1uMUJ6MG9TRFFVc2NtNk8zZHp6ckdYSm1oQ0htbEtkRlNINHJVSUk3WEcwVmVLcWJ1d09IWWN3b3JMTThGQTdIR1JDbTRhR2hoeTItNFNCOWJqM3ZhaWE4SzRFRzdrT001V1UwVmdtTlQ4MkJaRVFPY3Atd2JUUTlCZFp5RmtpSVHSAewBQVVfeXFMT1ZsdWd2NEZiZTFyaWhPREFsaHVLZkE5X1N0R1ZmT1BNZms0ZFlTT2NhUlVIdFlYY3Bwbk5KdXNFeTl1eTQzU1EtaktiNjB1c0g0QkxKRWJueDNCWDdhMjZJR3NPOGlKZ2dXX1lNdzJiNGJIcXhJYXdjZDR6U1djM25FNHVJMmpxdzVKcFV2X0ItYnFiUGh1dGZRZ0MwS2pHQ0tER0V3bUI2SWRQMHlkS1JYX0kzaG9wZGZ3eVVlUW1wNFpaR0kwZ3pkRG0xb2otbWZiWFQ4MWlIUFg5VUxpWFlmUFI5amYwU0hYTDA?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "India maps $22.7 trillion climate finance need for 2070 net zero ET Sustainability",
+   "uid": "f62d3577e9595a"
   },
   {
    "org": "Economic Times",
    "category": "ESG News",
    "keyword": "Renewable Energy",
-   "title": "Rising power demand may accelerate signing of pending renewable energy contracts in India: Report",
-   "article_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQelZUbXBSc1lrSXJqdEp0bDdkUHJreWx5Uzc0ZXhwOHdzZWR3Z0J4aEF4d0xFWVBmcFJrWUJiMmh5Q3lEOWwyclJEUGhnMWgxVldqbzN1dlJjV3NWWHpzLXowLTEzOUt2ZGNoX1Y1bEYtSlBTY2RLOVpSXzFpSmFyeUxtS1hLWWxaVXMwb09wc3NiRnhHY09tc2FIankxU2stN3NIYWxiWjdsVHl5NWQ0SnVGb1JoMlNxMHY1U3EyWkJoWlJhQ3NEbjBXS1R5clVxcS15UVQ5cENSSE5jWHVWSUdYZ0E3YnFYdFVudjI0d2RtMzjSAfgBQVVfeXFMUFJ4ZHJrLUZ0NkVJQmRwcXhUd2xUSG9NWUladS1XRTcwY25qVDZVNm1mRnYydV9xeXh2WmwtTHhIRkVrMWIyREtSMFJqNGVtUFpNUU83TzItbC1IOG9ueUJiOGFFTTEzSGg0eDEwNHc4Wi1tUVZndVZBN0QxRk00Mlp4N2d2YjRyM2d5OHpmTWZkemJFZnk1VmpzYW9vVFhSNFg5SjVDRHNXWDU1V2lrLTI5a1ozblBwcDFfR3NORGhqWDMzZ25yX01LZjZiTUpua1QzLXQwdU13UlZLVmQteU44XzRObEt3M005d1otQmMyS1FQM0ZyZjA?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "Rising power demand may accelerate signing of pending renewable energy contracts in India: Report ET EnergyWorld",
-   "uid": "86e6a2ee61abd8"
+   "title": "India's renewable energy boom faces project delays",
+   "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOURZWVhpM1Bielo1ZHZONXVxZG85YzJPVkJieUdQQ3ZfVWtuQVdmd2xzdnpzc2d6SFNpbThqYTBFTVpYVnlVWE51MUFLRF9DaG00QWwwYjhUQTRzeGNXSnhzUlhyNFhjMFZ4Nmtwb214MkFXUEZ4eXdVMGRKSlZUSTVydWNvV2dnMHRqU0FDTlBobzQtR25pa1o4UHRpQUwxZjcwWG50d2lNQndWNTI3UGdHdW5GYk91RUZyZ0dBOVU0dERWSlFDWdIBzgFBVV95cUxNc1QzU3pfSUM2Y3BBRXZ3dENzV1RFTTdkV0taWnA3TlBLMU5CblE5emtOd1EtUkJ4VU5RcENBbVUyREpSODdFMXB5dlFybjZPQU83TDV0bTNWZ3d0ZkRPQTBOc3RUR1pNd1NEdGt1WnBFUzMtc1lFTkdCb1hfSFg3Tm1Xbk1lbWpjak5TWU1EZ1MtSy1rOXlVeFdicWlCT1hlZkNFQUpqS2VjZ0pFLWNjX21PaEZIbWxad3BUX3RFVFdZZlNmX3lfQ2JDZUt0UQ?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "India's renewable energy boom faces project delays ET Sustainability",
+   "uid": "d3f0ffd491a981"
   },
   {
    "org": "Economic Times",
    "category": "ESG News",
-   "keyword": "Solar",
-   "title": "Ceigall+india+solar+projects+ahmednagar | Tag | energy",
-   "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHl3Mnl4M1JnNDBTQU9uaWhSYTlRTXl1SnBDVjVWSmxMR0VGcG5Ib0N3UHAxdXNPTE1iWnlUQTRQX3pFTzQwT0xHTUtFYW5yNEpLNDJSTVExSGVEWDB6cElzXzBQUFRxWEZ3Qjd0djM4R3VaOFIxczVNTWRDTTFMc0kxck54alZxbWtLTThnUDE?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "Ceigall+india+solar+projects+ahmednagar | Tag | energy ET EnergyWorld",
-   "uid": "7e30c6bf4c3543"
+   "keyword": "Sustainability",
+   "title": "India’s top companies step up emissions reporting, sustainability disclosures: KPMG",
+   "article_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZWtXWVVrYWNXaHk2RzNWUGg0RkVmX0lKRVV3eFVVU2JYVElvWWEtVXBUZTdCWlp6WXBJaF9sVlBTUjZkYVNhaFo3b1NTMDBIcmFXX0pjYTRZZ0J6UXczd1ZZRU5ja2dFLUlaX0dYWG52a05QdTBWcU1lZ2FKZERxOXRTNF8wcEUwajJDWWh5UUk4X3RUaFNOSVpTd2I4UDZOdTNlX003SlBVYmpjT01TbXpYalREZGpuU0YybHB1NFdrMTE3aFZBcW5Lb2RKdEdUQlhCcl93OTZYRUF20gHiAUFVX3lxTFBuOXU1eWltU0hOeVhmSlFCNFlGejhVZG5kc0ZFUkZWOTRPZ3Y0R3BlckZYSXhzWjZWQmY3MkpiLVNRYUtOWkR4dW5wNGRFOFctRENMeTMxZklSWlFlcGtIVWNRNzZFMlh3cHk3TGxodmtzWHFuTnN6cGJnSk1JYWktZmYwRjRRN3AwdGJUeTJKYzBjdURmaVZOMGhnMHRoLWJVTjF6cXdoRmVNVndyYm5WY1U2YmZhalhrRHBPcExtOHZ2VU8wOV9GbnVBMXZYek5SMzhGWGhfNlJfM212bTFWZHc?oc=5",
+   "date": "24 Dec 2026",
+   "snippet": "India’s top companies step up emissions reporting, sustainability disclosures: KPMG ET EnergyWorld",
+   "uid": "a3be99ebbf193a"
   },
   {
    "org": "Reuters",
    "category": "ESG News",
-   "keyword": "Carbon Emissions",
-   "title": "China's carbon emissions set for first fall in decade as early peak looks likelier",
-   "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWVxWFN6OU0za1NlUUNqVlpQVWtOM2JGeFNicmlGV05KOGg2blVvSWVvem5pbjdQdjBCWkhMUnF0d3NJYktkclQxOHN1dFNDTW9fa1VMWlZkeUU2eUF4VXFCS3MwOENaT0FqUGRuM0RhbUNIN0ZIU1h2eDY1a0pDTnJHNGk4UngwdGV6azBjejVXaDUwakwySUxaUl92WjBnRmQ5M19wUEdQQ1RXT2ppak1vckxYRkdFT2VBbG1lQ0hRMXc2?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "China's carbon emissions set for first fall in decade as early peak looks likelier Reuters",
-   "uid": "c2a4673b7b29e6"
+   "keyword": "Battery Storage",
+   "title": "Citi commits $400 million to India's NaBFID for solar and battery storage financing",
+   "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUJCdk5vdTg4elliaVJhQ0EyVHFraTducWZXd0pJd1UzTjkyZEZxem1kUGNwOHRSYWdrU25QUF95dUJmMElZTHA4Nm5ELTR3UExvUmhWQmxzMFdxaVZCSXhGVmc1dW1CamlPcGtCUm5FM1ByVzNZMmYyREJTVzFMeklDcy1UaUxQTzNiMS1oNTdBUlNjY3RnSFlwWXhubGRyeFNrbjVQVGdvd0V2aU51dmlrcU9peWFRRkE?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "Citi commits $400 million to India's NaBFID for solar and battery storage financing Reuters",
+   "uid": "b165c8fcc65a42"
   },
   {
-   "org": "Clifford Chance",
+   "org": "Bar & Bench",
    "category": "ESG News",
-   "keyword": "Green Bond",
-   "title": "Clifford Chance advises on Qair Polska's debut PLN 226 million green bond issuance",
-   "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUZLVEROSjk5ekx2WDRZRUxfVm9oQ2NqOW9odG1UR20wWlpYM1JfZkRxb0Z1VGNWRjU0TzlxUlRkbkptZ2NEaHNRekpGcWhjY3Z4eWZZTXMtTVhPd1FDT0RkLWVNcVE1MWtwdXVrWG9nX2VvVHRZUEYwazBzbmdQRXdCM2JRYVdiNEExcTZ3SzRlVmdwS01Ta2V3Z1pYTG1vSzdOeEQ3UnZUZjVmeHNqTmJOTDQ2bk9jTGxTV180XzdTYTREY2xVVlRRUXlQdFhM?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "Clifford Chance advises on Qair Polska's debut PLN 226 million green bond issuance Clifford Chance",
-   "uid": "aaf20d226c6cd8"
+   "keyword": "Green Hydrogen",
+   "title": "‘Electrolyser as a Service’: Decoding the GST classification puzzle in India's green hydrogen push",
+   "article_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ0dJMldUN1hHbTNFYk0ySXRpZDg2dzZWazNDWTN5OHRaQTI2RkctVmxUMDFxZkRMWHJvZFJRV3RSOTlWbmZ6OWJHbzQzUDR6RU1GU1ZoUkM1Mktvd25kUmQtOHd5S3U2MzBuRk42OWNMXzVKTTRyQ0FLTDI2OUxKYTZScElxZTc4WnRlTnpYUWo3YWJYR3lMR1JyQmpOcVFTSGgxdmVwd01oX3g5cXM1cmllSl8zZ0IzYUs3el9zRlFQYkJZSDVZQXUtTVgzcG51VmdJQi1RVEtnOFnSAegBQVVfeXFMTW9ZamRCUTBQRXJzdEZjYkJfUlF6RU04MlZGLVY1d1RVellxTGlNaGVDeUNXZDI3OGJPb3poSjdoaTJ2T0RKQ21EQkpTYjN5X09iSHdCN2hDSXhxSUZHX3R3enRqbWdJZFkzSlA0N2ZrcWY4b3RRdDhYNWhXYW1Hb2huYTlzazVVYS1TSEEweHVITE1TbWEtVGllQ3BwajlsMHA1aDM4YUw5bHh2TkFiZkM1ODM1d0t4djU3R3RhN3VFSXlxRmJIV29ZejV5ZlpUR0lSSDhERERMV2FBSi1oU1BpSEVnVHBEaQ?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "‘Electrolyser as a Service’: Decoding the GST classification puzzle in India's green hydrogen push Bar and Bench",
+   "uid": "30caae66d50dc0"
   },
   {
-   "org": "Linklaters",
+   "org": "LiveLaw",
    "category": "ESG News",
-   "keyword": "Taxonomy",
-   "title": "EU: Platform proposes further simplification of Taxonomy reporting, Premlata Fagan",
-   "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcFdfZFpIVDBId1hKOGFHSHdxX0ExMUUwX0Y1UlNLbkFBNlR6VU14NldtVURGTFA1bkpkWkEyQ0EyaWtZMDE0RTRvdHlkRXE3eWVDU1prcjRxd2hWRU1PRmpxSmg5U1lZSVliRVVpSWt6RnVEWmVwUlUtVjJlOTUxWWZ5c2pqQ3E0Z1pLbkFoaWlQbkZLX2RKUGctUENKMnVvTFYtS0VRSUxjQW4tVEVfY0paank3NDlDX2FTTg?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "EU: Platform proposes further simplification of Taxonomy reporting, Premlata Fagan Linklaters",
-   "uid": "440a6984214489"
-  },
-  {
-   "org": "Linklaters",
-   "category": "ESG News",
-   "keyword": "ESG Rating",
-   "title": "EU: ESMA finalises guidelines on the endorsement regime under the ESG Rating Regulation",
-   "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0V2UEZIRjI3cTNHTmFrV0Z1YlNVWHpQMFlHaVp1M3hTcnAxVTVoUEpoVGJTcjlfMWdvNll3ZGNpS1ZwRVpnYzJ0WmlWdlhWb3RIcUFWa1VSdHNLa0N1dHhJb1d6alNOZzBKX2FKdmJQMzdpT2NzRGNSX1BIRlNCMGNwOXVKQWxySl91U2dFamlybGNEODhkUGZldzY4WnFJTHV6a1BlZ1Q0TEY5SVQxVWVNclA4S1pkeFJrT0NFTXpRUVVTUFlTQ2pnSnpaT3F5?oc=5",
-   "date": "17 Dec 2026",
-   "snippet": "EU: ESMA finalises guidelines on the endorsement regime under the ESG Rating Regulation Linklaters",
-   "uid": "23053313b8aaeb"
+   "keyword": "Assurance",
+   "title": "Read all Latest Updates on and about Anees v. The New India Assurance Company Ltd 2026 LiveLaw (AB) 1074",
+   "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1lXbmtydWpaR3FJN1VLNEs3ODhRc2NkT2VPbXAxLXItSnIwZ2JYZTNzUUxtc3RVMzBlZWo0Sk1Jay01czBWRzVBaUpLV21LeFBIb3hVR1NPMHlhdU9rTzJzUmM4ai11anJ1V0NBSE9mbVJTSVYwZ3B5eTZDd0JVU3J0ZXNvS2ktb3VWXzFxQXgzRE10cmFz?oc=5",
+   "date": "25 Dec 2026",
+   "snippet": "Read all Latest Updates on and about Anees v. The New India Assurance Company Ltd 2026 LiveLaw (AB) 1074 Live Law",
+   "uid": "1acd325140b8f9"
   },
   {
    "org": "UN Global Compact",
@@ -386,51 +315,31 @@
    "org": "World Economic Forum",
    "category": "ESG News",
    "keyword": "World Economic Forum",
-   "title": "When will India have more people than China? | World Economic Forum",
-   "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3FRaVlWMGFPaDFzRHV4TFJpVDdFd0RBRVFzZS1EeFNyQ1Z4WFNoTzlXQnpoeDg2SGdiUkVzbUV0TG9ZOTBtZndmNHFoWDhBSHBtLVVMTUIxMkwyamFrdTUyYzdhS2piRTdFS194YzBFNXhtWW1nYzRobG5sYktxbDJZcnRQMm9XQ2RzR1JXM1VOUEhZSUZCYVV5dw?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "When will India have more people than China? | World Economic Forum World Economic Forum",
-   "uid": "3f66714b504304"
+   "title": "Road To Davos | Kiara Winona Sweeney: 'Stop making sustainability a sacrifice'",
+   "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11QW1UX18zQ0EyR29hcVpNZ3pZakJwRHFLMUdIdFFCQWdwSU1JSzdFUV9KcTB6NlZCN2VmcERUUHJWX21YT0Z1S1p6b0ZfcHZOUHg4NUZrUktTX1F1UnJHRUdlZ3ZKdw?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "Road To Davos | Kiara Winona Sweeney: 'Stop making sustainability a sacrifice' World Economic Forum",
+   "uid": "824c8effc5a14e"
   },
   {
    "org": "World Economic Forum",
    "category": "ESG News",
    "keyword": "World Economic Forum",
-   "title": "Why grid infrastructure is the key to renewable energy in emerging markets",
-   "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2hGUkRWV29oeVBGYXp6M1BaRUI1ZXVvTFotZTdLNzNJMWtQaWUyVEtzVmU0UkZqZU9xajl3UkFXVDFVTldBb09rTkdVdlcwWU1HTkI1TS0wVGZVWlpxMkhua1o0Z2ZPSldvSGZGMnRxcGsxdUN0T0ZJNXJvcTlvYXR2TlYxYktmcHRCcWpfRVFCTHl1YVV5MUVNRnhWSThsV2loTzM3dExiOHM?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "Why grid infrastructure is the key to renewable energy in emerging markets World Economic Forum",
-   "uid": "2d0332e4b8ff78"
+   "title": "Videos - World Economic Forum",
+   "article_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FNjhQOVN3U3JLSXZibWFkNWQ1UlhpbTRnZ3hYRVVZMHBlVFdxMl9EYVFoVE9mdWtMQlY2UDI4VXBRNDdP?oc=5",
+   "date": "23 Dec 2026",
+   "snippet": "Videos World Economic Forum",
+   "uid": "295e66e6c2d285"
   },
   {
    "org": "World Economic Forum",
    "category": "ESG News",
    "keyword": "World Economic Forum",
-   "title": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond",
-   "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjNSMUZIVFJTVGxoUEs3Vm8yR0lfd1VKX2NaSVlXbkFqME5ROTYyQW9meUFvNFFXWExRdzloSEJ5bTZSbzVkdEN3MDBRbUxvZHg1cHhnMjBTOXlIbVBLTGlrelRqMmw1RG9FVVAxNVI2U2NHdWN0UVJJUkpNMG5YZzBfUDJHRWNaWGMzMzlVVWZZdUVraklPQW5aYUJGdWRuQjF3WFFtQWJlNndENXZFSmhJZmd4cjQ?oc=5",
-   "date": "16 Dec 2026",
-   "snippet": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond World Economic Forum",
-   "uid": "a36c3c8acf40f3"
-  },
-  {
-   "org": "GRI",
-   "category": "ESG News",
-   "keyword": "ISSB",
-   "title": "To: International Sustainability Standards Board (ISSB) 7 Westferry Circus, Canary Wharf London E14 4HD United Kingdom Subject",
-   "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEVOUXJkeVpTTW5jVUFEZ2JVTzYtanhqd1hKcm5hX3pmNURVZjBIQTQ1MFl1VDUzczhGVnFJRGxxLUdZamIzaEFjV19Vek5sWVdDeENmNlYxUTU3QjkzRURmWVR3aVRfd0xWZFVlelFYcDVlMUhud19NVjRvYzhVanNtZ3huVzY1OWkxRE4tSmNDQUhZTkpwZGQzYXVDRTYzdFFQbg?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "To: International Sustainability Standards Board (ISSB) 7 Westferry Circus, Canary Wharf London E14 4HD United Kingdom Subject GRI",
-   "uid": "5bdbbf347336e1"
-  },
-  {
-   "org": "GRI",
-   "category": "ESG News",
-   "keyword": "GRI",
-   "title": "GRI calls for further integration of nature reporting standards",
-   "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnJfczBqS2lVYVpWWVZ3QVhaVEVMX3BYV0ZBZ1Z4TjJxUl9DQzZBbWN6NFU2RmdScHc4RnhKZUdGRWRVUjVWLVBGN2p0NEJoZUxKWFpDc1ZHTWNsTm9aVHducUpMM0tZbGFYUTUteHltLUd1aTZ3LW5OZzYwSVM3YjBDWEhtVHNvZGxUelB2WXRoNktHdWo0cm5GN25jS081QVNOZ1NBUWUwUEh2dEtBbGFyUQ?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "GRI calls for further integration of nature reporting standards GRI",
-   "uid": "a4fa6e79f51292"
+   "title": "World Economic Forum Annual Meeting",
+   "article_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhYThHbVducWZicEhZVEhZOElsb21obTBvYXNSOEJMSVlsa09mOWhOWF9pWG9IMFpfOWhBdHpBNHY0MzBxdUxwTFg1MUp5SzBVWnpkQURXOG9UV0xlQ3BrVHRqRGkxSnZ0emEzd1dZRXVBU1lPdTlUNERlTF8wcDA?oc=5",
+   "date": "25 Dec 2026",
+   "snippet": "World Economic Forum Annual Meeting World Economic Forum",
+   "uid": "dae12f7b52ef2a"
   },
   {
    "org": "ISSB / SASB (IFRS Foundation)",
@@ -465,42 +374,42 @@
   {
    "org": "Indian Green Building Council (IGBC) – CII",
    "category": "ESG News",
-   "keyword": "Net Zero",
-   "title": "CII-IGBC & ESG Net Zero program",
-   "article_url": "https://d1owjfc1d3lv0e.cloudfront.net/website-assets/frontend-assets/html_pdfs/CII-IGBC and ESG Net Zero Program brochure.pdf",
-   "date": "",
-   "snippet": "CII-IGBC & ESG Net Zero program",
-   "uid": "72288b5eac65a1"
+   "keyword": "Climate Policy",
+   "title": "From Policy to Investment: Financing India’s Green Built Environment Transition",
+   "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeW9pdWNucGY1RFU1VGxpZExGSEluRjliTFk5elpPNTNYakgtTVFBeThIeHlWQk5vdTNLRXRBQWtHMGhfU21HS0hPSUFBRXVrb1hUOTI2cV9JSE5XXzRkLVRXLUFlQmpQaHNoQXllTWVLbzZBekVFcFJQVHZtQmJuSi15VzZFMVEzNWhvRWc2M3VHWWgyRHd2SlRCbmtENTM1elFidEM4bTFJUEFtTXhIaVc3VzZxa3JpWlE?oc=5",
+   "date": "24 Dec 2026",
+   "snippet": "From Policy to Investment: Financing India’s Green Built Environment Transition Climate Policy Initiative",
+   "uid": "406ef762185789"
   },
   {
-   "org": "Scroll.in",
+   "org": "DD News",
+   "category": "ESG News",
+   "keyword": "Climate Finance",
+   "title": "India and France discuss climate finance, COP31 priorities",
+   "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY181RUhHQ1M1OXBfc2lhYTBZZmQ5dnNXWWV6Mk51N19wdkx0UHNWUFN1NjdfaHpjVHNJRnktQjM0TVViQjJFMGsxMXE4aUFXQlV5dHNqLWotbTNLdmFYTXNyeHJ3aThlMmpxb0Q3YWJQYzQ5TFFJX3lmZW9XRmJHUklMM0hQRVpqTDgw?oc=5",
+   "date": "24 Dec 2026",
+   "snippet": "India and France discuss climate finance, COP31 priorities DD News",
+   "uid": "ef08bba840833f"
+  },
+  {
+   "org": "DD News",
+   "category": "ESG News",
+   "keyword": "Climate Action",
+   "title": "India to push for equitable, solution-oriented climate action at COP31 in Türkiye: Bhupender Yadav",
+   "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV21jdi1pYVA4TTY2QUdLaDZfX29jZFBkUGplQlE3VWFCVFRKc1lwOEZEWS1MQ1NDdHBuYkIwY3ZvS3V3RXVCcTY4b2xoYmNNUEdjdEZRWVhxSmF5TEZsZFZ2dFVMNFJtNGZwY21zd2R4OEYxTWh5Y2lEYmlnbTFiU0JiWnB4Nk1TdlhHSWE0dzY5ZVhaR3U1SG9vTmxGRFBwWUQ1eF9PYnNSSGExcmVrdEwyVnZJbHdlYTVORFNUbw?oc=5",
+   "date": "25 Dec 2026",
+   "snippet": "India to push for equitable, solution-oriented climate action at COP31 in Türkiye: Bhupender Yadav DD News",
+   "uid": "aadeaec402a20d"
+  },
+  {
+   "org": "DD News",
    "category": "ESG News",
    "keyword": "COP31",
-   "title": "India opting out of COP31 electrification pledge could be a practical climate decision",
-   "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFFvMGEyUFctaWQtODMwUVYwbjAtTnJtVEVadExqcUhFN2pPVm1PY2JhWG9OSGJ5eDFYU210SXZCejFhd1FfUmJrNG0wR3h4RWhTZ0hrcGZHTjBOWmNNN0d3NWxvYzZIbUpyVkIxamVMd1d5TFdsdlJ1SU1UbzJCUk56ZXhQSjdWb0F6Q2hMVWRyUHZEZ3lsZzgtR0FRQ3AwOHdnTmdhdU5fVUo2bmVxcFRIQl9pUkREWmI3NNIBwgFBVV95cUxQZkJNdDhoSW5FRjdrN1cwYUsyclNmdjBPN2NRM0UzWnNnUGhiOXhMUkVMWmp2TXVfQ0VMYmF6dDF3ZENCZ2pCMFF3MlZZVUZTb3R5SExnQllVUUc3aGgwNUlpajRIVFlWdTlnbGx1WnhXSmlUZDdzaWo2bFdzNHpNLVNXVFVvbHRvMTktSDJQZXJlSllUbkZaMzZsUTF0a3hPRjZHSUZ5aTBwaUhiYU9ycFFoeGFLNzZZMkVDSTZVeDVJUQ?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "India opting out of COP31 electrification pledge could be a practical climate decision Scroll.in",
-   "uid": "ea1ad35ef7bf4b"
-  },
-  {
-   "org": "Circular Online",
-   "category": "ESG News",
-   "keyword": "Circular Economy",
-   "title": "Why the introduction of zero waste and the circular economy means COP31 wasn’t a total failure",
-   "article_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYlVCOWxOSlFRSGpWNlBCd1l5a1NXT3N0ZzlVQ1FfODFyejltNkp4VXVRYy1MUjEtVG52aS1LX2xwR2poOGtNTjNTc0VOS2pNRWZEdW5NY0s3UEVwOHh3Ykx5Ync5eE56V1pOWFNVbXF3MHVvc3RaS0hhNXl5dDhPckdKeG00SFhPcGJYaGh2TmxKSlFrempRUkwzaVZDWmVrd1dCTWFJSjRYaldGUVF1Sk1obExERE5pVFZDTGV0VEYwMEk3dzN0SUZOOHcyN2RNOFE?oc=5",
-   "date": "15 Dec 2026",
-   "snippet": "Why the introduction of zero waste and the circular economy means COP31 wasn’t a total failure Circular Online",
-   "uid": "48bd5252d986f5"
-  },
-  {
-   "org": "World Economic Forum",
-   "category": "ESG News",
-   "keyword": "World Economic Forum",
-   "title": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond",
-   "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjNSMUZIVFJTVGxoUEs3Vm8yR0lfd1VKX2NaSVlXbkFqME5ROTYyQW9meUFvNFFXWExRdzloSEJ5bTZSbzVkdEN3MDBRbUxvZHg1cHhnMjBTOXlIbVBLTGlrelRqMmw1RG9FVVAxNVI2U2NHdWN0UVJJUkpNMG5YZzBfUDJHRWNaWGMzMzlVVWZZdUVraklPQW5aYUJGdWRuQjF3WFFtQWJlNndENXZFSmhJZmd4cjQ?oc=5",
-   "date": "16 Dec 2026",
-   "snippet": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond World Economic Forum",
-   "uid": "a36c3c8acf40f3"
+   "title": "India calls for transparent and equitable global climate stocktake at COP31, seeks accountability on finance and technology transfer",
+   "article_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSGxsbUNlUHFlLWNlcXluNXVXMEh4UWFtYlV0V201RC00QlBrZGhQQWtSX1A2UjVOTWtyLTRUSkgwd2FyM3BQZ0JaaDV4Y213OGl6N2pIU3J2ZEdGQnczNURoRlE5WmVRamI1WXRnS0RhNmZxWGRHbWMzRUZ2emMxSW8tV3B0Tk42MzdQUkV5S2h6MlZlcEY4M3dtMEk3RU42NDk3eHpucDBzNEFodkRIS2V4ZHcyUWN3Rm54SmlQb3ZUVjVSWXhSSFQxRkhVck03eExheGV3Sk9hRUExNlZ6d2xsdDA4UzZkVkFobmdB?oc=5",
+   "date": "24 Dec 2026",
+   "snippet": "India calls for transparent and equitable global climate stocktake at COP31, seeks accountability on finance and technology transfer DD News",
+   "uid": "20938483d9cdf6"
   }
  ]
 }
